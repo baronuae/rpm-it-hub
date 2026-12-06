@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-06T10:39:22+00:00",
+ "updated": "2026-12-06T18:58:33+00:00",
  "items": [
+  {
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "date": "2026-12-06T18:36:49+00:00"
+  },
+  {
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "date": "2026-12-06T17:23:14+00:00"
+  },
+  {
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "date": "2026-12-06T15:13:25+00:00"
+  },
   {
    "title": "Mixpanel discloses new security breach impacting customers",
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
    "date": "2026-12-05T20:33:30+00:00"
-  },
-  {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "date": "2026-12-05T19:29:11+00:00"
   },
   {
    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -24,18 +36,6 @@
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
    "date": "2026-12-05T17:28:53+00:00"
-  },
-  {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "date": "2026-12-05T15:05:15+00:00"
-  },
-  {
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "date": "2026-12-05T14:10:19+00:00"
   },
   {
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
