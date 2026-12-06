@@ -1,35 +1,11 @@
 {
- "updated": "2026-12-06T02:07:58+00:00",
+ "updated": "2026-12-06T02:08:56+00:00",
  "items": [
-  {
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-   "date": "2026-12-05T22:46:47+00:00"
-  },
-  {
-   "title": "Yo, one of the most pointless apps ever, is back",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-   "date": "2026-12-05T20:55:57+00:00"
-  },
   {
    "title": "Mixpanel discloses new security breach impacting customers",
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
    "date": "2026-12-05T20:33:30+00:00"
-  },
-  {
-   "title": "Fortnite launches its ‘next era’ with a new way to play",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-   "date": "2026-12-05T20:33:04+00:00"
-  },
-  {
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "date": "2026-12-05T19:49:32+00:00"
   },
   {
    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -84,6 +60,30 @@
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "date": "2026-12-03T17:00:00+00:00"
+  },
+  {
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "date": "2026-12-03T02:34:26+00:00"
+  },
+  {
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "date": "2026-12-01T22:34:57+00:00"
+  },
+  {
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "date": "2026-12-01T19:17:08+00:00"
+  },
+  {
+   "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+   "date": "2026-12-01T17:00:00+00:00"
   }
  ]
 }
