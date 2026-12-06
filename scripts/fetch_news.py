@@ -8,7 +8,6 @@ FEEDS = [  # (source name, feed URL) - IT approves this list in the live version
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("Microsoft Security", "https://www.microsoft.com/en-us/security/blog/feed/"),
-    ("The Verge", "https://www.theverge.com/rss/index.xml"),
     ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/technology-lab"),
     ("Gulf Business", "https://gulfbusiness.com/feed/"),
 ]
