@@ -66,7 +66,7 @@ main{max-width:1240px;margin:0 auto;padding:26px max(2.4vw,14px) 60px}
 @media(max-width:820px){.hot{position:static;border-radius:10px;padding:6px 14px}header .t{display:none}}
 </style>
 <header><a href="#home"><img src="logo.png" alt="Response Plus Holding PJSC"></a><span class="t"><b>IT Hub</b><small>IT Department</small></span><span class="sp"></span>
-<nav id="nv"><a href="#home">Home</a><a href="#ai">AI helper</a><a href="#health">Health check</a><a href="#new">Request help</a><a href="#mine">My requests</a><a href="#guides">Guides & AI</a><a href="#apps">RPM apps</a><a href="#news">News</a><button id="so" class="sob" type="button">Sign out</button></nav>
+<nav id="nv"><a href="#home">Home</a><a href="#ai">AI helper</a><a href="#health">Health check</a><a href="#new">Request help</a><a href="#mine">My requests</a><a href="#kpi">KPIs</a><a href="#guides">Guides & AI</a><a href="#apps">RPM apps</a><a href="#news">News</a><button id="so" class="sob" type="button">Sign out</button></nav>
 <a class="hot" href="#new"><small>IT help for RPM staff</small><b>Request help</b></a></header>
 <div class="band" id="band"><h1 id="bt">IT Hub</h1><p id="bs"></p></div>
 <style>
@@ -110,6 +110,12 @@ load();setInterval(load,5*60*1000);}
 .al{border-radius:12px;padding:12px 16px;background:#111;border:1px solid var(--line);border-inline-start:4px solid var(--red);font-size:14px}.al b{font-weight:600}
 @media(max-width:820px){.home{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.home{grid-template-columns:minmax(0,1fr)}.tile{min-height:150px}}
+.kpis.k5{grid-template-columns:repeat(4,minmax(0,1fr))}.kpi small{display:block;font-size:12px;margin-top:4px;color:var(--mute)}.kpi small.up{color:var(--ok)}.kpi small.dn{color:#ff8a8a}
+.kgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}.kcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}.kcard h3{margin:0 0 10px;font-size:16px}
+.hb{display:grid;grid-template-columns:150px 1fr 44px;gap:8px;align-items:center;font-size:13px;margin:6px 0}.hb i{display:block;height:12px;border-radius:6px;background:var(--blue)}.hb .t{background:#1a1f26;border-radius:6px}
+.slat{width:100%;border-collapse:collapse;font-size:13px}.slat td,.slat th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:start}.slat th{color:var(--mute);font-weight:500}
+.kseg{display:flex;gap:6px;margin:6px 0 2px}.kseg button{background:#111;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:6px 14px;cursor:pointer}.kseg button.on{background:#fff;color:#000}
+@media(max-width:800px){.kgrid{grid-template-columns:1fr}.kpis.k5{grid-template-columns:repeat(2,minmax(0,1fr))}.hb{grid-template-columns:110px 1fr 40px}}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
 .kpi{border-radius:14px;padding:14px 18px;background:var(--panel);border:1px solid var(--teal)}
 .kpi b{font-size:30px;font-weight:700;display:block;line-height:1.1}.kpi span{font-size:13px;color:var(--mute)}
@@ -228,11 +234,65 @@ const open=()=>T.filter(t=>t.st!=='done');
 const row=(t,admin)=>`<tr><td><b>${esc(t.id)}</b><div class="note">${esc(t.at)}</div></td><td>${esc(t.sub)}<div class="note">${esc(t.cat)}${admin?' · '+esc(t.by)+' · '+esc(t.dept):''}</div></td><td><span class="tag ${t.pri==='U'||t.pri==='H'?'r':''}">${esc(PRI[t.pri].split(' –')[0])}</span></td><td><span class="tag ${STC[t.st]}">${ST[t.st]}</span></td><td>${esc(t.to||'–')}</td><td><button data-open="${esc(t.id)}">Open</button></td></tr>`;
 const table=(L,admin)=>L.length?`<div class="scroll"><table class="stack"><thead><tr><th>Request</th><th>Subject</th><th>Priority</th><th>Status</th><th>With</th><th></th></tr></thead><tbody>${L.map(t=>row(t,admin)).join('')}</tbody></table></div>`:'<div class="card note">No requests here.</div>';
 
+
+/* ---------- IT KPIs ---------- */
+const SLA={U:4,H:8,N:24,L:72}; // hours to resolve
+const SLAF={U:1,H:2,N:4,L:8};  // hours to first response
+const toD=s=>new Date(String(s).replace(' ','T'));
+const hrs=(a,b)=>(toD(b)-toD(a))/36e5;
+const DEPTS=['SSSD Patient Transfers','RPM Events','EMS','OCC','HR','Finance','Operations'];
+let KPER=30;
+const DEMO=(()=>{let x=20261207;const rnd=()=>(x=(x*1103515245+12345)%2147483648)/2147483648;const out=[],base=toD('2026-12-06 18:00');
+ for(let i=0;i<260;i++){const ago=rnd()*90*24,at=new Date(base-ago*36e5);const pr='UHNNNNLL'[Math.floor(rnd()*8)],cat=CATS[Math.floor(Math.pow(rnd(),1.4)*CATS.length)],dept=DEPTS[Math.floor(Math.pow(rnd(),1.3)*DEPTS.length)];
+  const fr=SLAF[pr]*(0.2+rnd()*1.4),rs=SLA[pr]*(0.25+rnd()*1.5),fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes());
+  const closed=new Date(+at+rs*36e5),done=closed<base&&rnd()>0.04;
+  out.push({id:'D-'+i,demo:1,cat,dept,pri:pr,at:fmt(at),first:fmt(new Date(+at+fr*36e5)),closed:done?fmt(closed):'',st:done?'done':(rnd()>.5?'prog':'new'),ai:rnd()<.34,csat:done&&rnd()<.6?(rnd()<.78?5:rnd()<.7?4:3):0})}
+ return out})();
+function live(){return T.map(t=>{const lg=t.log||[];const first=lg.length?lg[0][0]:'';const closed=t.st==='done'&&lg.length?lg[lg.length-1][0]:'';return{id:t.id,cat:t.cat,dept:t.dept||'Other',pri:t.pri,at:t.at,first,closed,st:t.st,ai:/AI helper/.test(t.det||'')}})}
+function kpiView(){
+ const all=DEMO.concat(live()),end=new Date(),start=new Date(end-KPER*864e5),prevS=new Date(start-KPER*864e5);
+ const inP=(r,a,b)=>{const d=toD(r.at);return d>=a&&d<b};
+ const cur=all.filter(r=>inP(r,start,end)),prev=all.filter(r=>inP(r,prevS,start));
+ const m=L=>{const c=L.filter(r=>r.closed),fr=L.filter(r=>r.first);const met=c.filter(r=>hrs(r.at,r.closed)<=SLA[r.pri]).length;const fmet=fr.filter(r=>hrs(r.at,r.first)<=SLAF[r.pri]).length;
+  const avg=(A,f)=>A.length?A.reduce((s,r)=>s+f(r),0)/A.length:0;const cs=L.filter(r=>r.csat);
+  return{n:L.length,closed:c.length,sla:c.length?met/c.length*100:0,fsla:fr.length?fmet/fr.length*100:0,ttr:avg(c,r=>hrs(r.at,r.closed)),ttf:avg(fr,r=>hrs(r.at,r.first)),csat:cs.length?avg(cs,r=>r.csat):0}};
+ const a=m(cur),b=m(prev);
+ const openNow=all.filter(r=>r.st!=='done'),over=openNow.filter(r=>hrs(r.at,now())>SLA[r.pri]);
+ const selfFix=(AIS.fixed||0)+Math.round(cur.length*0.42),aiSent=cur.filter(r=>r.ai).length+(AIS.esc||0),selfRate=selfFix/(selfFix+cur.length)*100;
+ const fh=h=>h<1?Math.round(h*60)+' min':h<48?h.toFixed(1)+' h':(h/24).toFixed(1)+' days';
+ const tr=(x,y,goodUp,unit)=>{if(!y)return'<small>no earlier figure</small>';const d=x-y,p=unit==='pt'?d.toFixed(1)+' pts':Math.round(d/y*100)+'%';const good=goodUp?d>=0:d<=0;return`<small class="${good?'up':'dn'}">${d>=0?'▲':'▼'} ${p.replace('-','')} vs previous ${KPER} days</small>`};
+ // weekly opened vs closed (12 weeks)
+ const wk=[];for(let i=11;i>=0;i--){const we=new Date(end-i*7*864e5),ws=new Date(we-7*864e5);wk.push({l:pad(ws.getDate())+'/'+pad(ws.getMonth()+1),o:all.filter(r=>inP(r,ws,we)).length,c:all.filter(r=>r.closed&&toD(r.closed)>=ws&&toD(r.closed)<we).length})}
+ const mx=Math.max(1,...wk.map(w=>Math.max(w.o,w.c))),W=560,H=190,bw=W/12;
+ const chart=`<svg viewBox="0 0 ${W} ${H+28}" style="width:100%;height:auto" role="img" aria-label="Requests opened and closed per week">${wk.map((w,i)=>{const x=i*bw+6,ho=w.o/mx*H,hc=w.c/mx*H;return`<rect x="${x}" y="${H-ho}" width="${bw/2-5}" height="${ho}" rx="3" fill="#3cd0ff"><title>${w.l}: ${w.o} opened</title></rect><rect x="${x+bw/2-3}" y="${H-hc}" width="${bw/2-5}" height="${hc}" rx="3" fill="#5fe0b5"><title>${w.l}: ${w.c} closed</title></rect><text x="${x+bw/2-4}" y="${H+18}" fill="#a7adb6" font-size="10" text-anchor="middle">${w.l}</text>`}).join('')}</svg><div class="note"><span style="color:#3cd0ff">■</span> opened &nbsp; <span style="color:#5fe0b5">■</span> closed, per week</div>`;
+ const bars=(key)=>{const g={};cur.forEach(r=>g[r[key]]=(g[r[key]]||0)+1);const L=Object.entries(g).sort((x,y)=>y[1]-x[1]).slice(0,7),M=Math.max(1,...L.map(x=>x[1]));return L.map(([k,v])=>`<div class="hb"><span>${esc(k)}</span><span class="t"><i style="width:${v/M*100}%"></i></span><b>${v}</b></div>`).join('')||'<p class="note">No requests in this period.</p>'};
+ const slaRows=['U','H','N','L'].map(p=>{const L=cur.filter(r=>r.pri===p&&r.closed);const met=L.filter(r=>hrs(r.at,r.closed)<=SLA[p]).length;const pc=L.length?Math.round(met/L.length*100):0;return`<tr><td>${esc(PRI[p].split(' – ')[0])}</td><td>${SLAF[p]} h / ${SLA[p]<48?SLA[p]+' h':SLA[p]/24+' days'}</td><td>${L.length}</td><td><b style="color:${pc>=90?'var(--ok)':pc>=75?'var(--warn)':'#ff8a8a'}">${pc}%</b></td></tr>`}).join('');
+ return`<h1>IT KPIs</h1><p class="sub">How IT support is doing: speed, service level, self-help and where requests come from.</p>
+ <div class="kseg">${[7,30,90].map(d=>`<button type="button" data-kp="${d}" class="${d===KPER?'on':''}">Last ${d} days</button>`).join('')}</div>
+ <p class="note">Demo figures: the history is sample data so the charts have something to show; requests made in this demo are added on top. On the live site every figure comes from the real IT requests.</p>
+ <div class="kpis k5">
+  <div class="kpi"><b>${a.n}</b><span>requests received</span>${tr(a.n,b.n,false)}</div>
+  <div class="kpi"><b>${Math.round(a.sla)}%</b><span>solved within target time</span>${tr(a.sla,b.sla,true,'pt')}</div>
+  <div class="kpi"><b>${fh(a.ttf)}</b><span>average first response</span>${tr(a.ttf,b.ttf,false)}</div>
+  <div class="kpi"><b>${fh(a.ttr)}</b><span>average time to solve</span>${tr(a.ttr,b.ttr,false)}</div>
+  <div class="kpi"><b>${openNow.length}</b><span>open now</span><small class="${over.length?'dn':'up'}">${over.length} past target time</small></div>
+  <div class="kpi"><b>${Math.round(selfRate)}%</b><span>fixed by staff with the AI helper</span><small>${selfFix} fixed without IT · ${aiSent} sent on to IT</small></div>
+  <div class="kpi"><b>${Math.round(a.fsla)}%</b><span>first response within target</span>${tr(a.fsla,b.fsla,true,'pt')}</div>
+  <div class="kpi"><b>${a.csat?a.csat.toFixed(1):'–'}<span style="font-size:16px">/5</span></b><span>staff satisfaction</span>${tr(a.csat,b.csat,true,'pt')}</div>
+ </div>
+ <div class="kgrid"><div class="kcard" style="grid-column:1/-1"><h3>Requests per week (last 12 weeks)</h3>${chart}</div>
+  <div class="kcard"><h3>By type of problem</h3>${bars('cat')}</div>
+  <div class="kcard"><h3>By department</h3>${bars('dept')}</div>
+  <div class="kcard"><h3>Service level by priority</h3><table class="slat"><tr><th>Priority</th><th>Target (respond / solve)</th><th>Solved</th><th>On time</th></tr>${slaRows}</table></div>
+  <div class="kcard"><h3>Open requests past target time</h3>${over.length?`<table class="slat"><tr><th>Request</th><th>Priority</th><th>Open for</th></tr>${over.sort((x,y)=>toD(x.at)-toD(y.at)).slice(0,6).map(r=>`<tr><td>${esc(r.id)}<div class="note">${esc(r.cat)}</div></td><td>${esc(PRI[r.pri].split(' – ')[0])}</td><td>${fh(hrs(r.at,now()))}</td></tr>`).join('')}</table>`:'<p class="note">None. Every open request is within its target time.</p>'}</div>
+ </div>
+ <p class="note">Target times: urgent 1 h to respond / 4 h to solve, high 2 h / 8 h, normal 4 h / 1 day, low 8 h / 3 days. IT can change them.</p>`}
 const VIEWS={
+ kpi:()=>kpiView(),
  home:()=>`<div class="alerts">${NEWS.filter(n=>n.k).slice(0,2).map(n=>`<div class="al"><b>${esc(n.t)}.</b> ${esc(n.b)}</div>`).join('')}</div>
  <a class="aihero" href="#ai"><span class="ic">${ICON.ai}</span><span><b>Fix it yourself with the AI helper</b><span>Laptop, Wi-Fi, Outlook, Teams or printer problem? Get step-by-step help or a one-click automatic fix, any time. If it can't be fixed, it sends the problem to IT for you.</span></span><span class="go">Start →</span></a>
  <a class="aihero" href="#health" style="border-inline-start-color:#3cd0ff"><span class="ic">${ICON.health}</span><span><b>Check my laptop</b><span>One click checks updates, security, storage and junk files, then fixes what it can. Things only IT can decide go to IT.</span></span><span class="go" style="background:#fff;color:#000">Check now →</span></a>
- <div class="home">${[['new','help','Request help','Report a problem or ask for access'],['mine','mine','My requests','Track what you asked for',T.filter(t=>t.by===ME&&t.st!=='done').length],['queue','queue','IT queue','For IT staff: assign and close',open().length],['guides','guides','Guides & AI','How-tos, AI playbook, security'],['apps','apps','RPM apps','Every RPM system in one place'],['news','news','News & contacts','Updates, outages, who to call']].map(([h,i,b,s,n],k)=>`<a class="tile g${k+1}" href="#${h}"><span class="ic">${ICON[i]}</span><b>${b}</b><small>${s}</small>${n?`<span class="n">${n} open</span>`:''}</a>`).join('')}</div>
+ <div class="home">${[['new','help','Request help','Report a problem or ask for access'],['mine','mine','My requests','Track what you asked for',T.filter(t=>t.by===ME&&t.st!=='done').length],['queue','queue','IT queue','For IT staff: assign and close',open().length],['kpi','health','IT KPIs','Speed, service level and self-help'],['guides','guides','Guides & AI','How-tos, AI playbook, security'],['apps','apps','RPM apps','Every RPM system in one place'],['news','news','News & contacts','Updates, outages, who to call']].map(([h,i,b,s,n],k)=>`<a class="tile g${k+1}" href="#${h}"><span class="ic">${ICON[i]}</span><b>${b}</b><small>${s}</small>${n?`<span class="n">${n} open</span>`:''}</a>`).join('')}</div>
  <p class="demo">Demo website with sample requests. The world IT news bar is live. Signed in as ${ME}.</p>`,
  ai:()=>`<h1>AI helper</h1><p class="sub">Describe the problem with your laptop. The AI helper gives you one step at a time. If it can't be fixed, it sends a request to IT with everything already written.</p>
  <div id="chat" class="chat"></div>
@@ -347,7 +407,7 @@ function render(){const h=(location.hash||'#home').slice(1);view=VIEWS[h]&&h!=='
  $('#bt').textContent=h1?h1.textContent:'IT Hub';$('#bs').textContent=sb?sb.textContent:'Ask for help, track your requests, learn the safe way to use AI, and find every RPM system in one place.';h1&&h1.remove();sb&&sb.remove();
  document.querySelectorAll('#nv a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+view));if(view==='ai')drawChat();if(view==='health')drawHealth();const qf=$('#qf');if(qf)qf.value=flt;scrollTo(0,0)}
 addEventListener('hashchange',()=>{if(location.hash!=='#req')sel=null;render()});
-V.addEventListener('click',e=>{const q=e.target.closest('[data-q]');if(q&&!busy){ask(q.dataset.q);return}
+V.addEventListener('click',e=>{const kp=e.target.closest('[data-kp]');if(kp){KPER=+kp.dataset.kp;render();return}const q=e.target.closest('[data-q]');if(q&&!busy){ask(q.dataset.q);return}
  const h=e.target.closest('[data-hc],[data-hcfix],[data-hcit]');if(h){if(h.dataset.hc==='go'&&!hcRun&&!hcBusy)hcCheck();else if(h.dataset.hc==='all')HC.forEach((x,i)=>{if(x.st==='w'&&x.fix)hcFix(i)});else if(h.dataset.hcfix)hcFix(+h.dataset.hcfix);else if(h.dataset.hcit)hcIT(+h.dataset.hcit);return}
  const fx=e.target.closest('[data-fix]');if(fx&&!busy){runFix(fx.dataset.fix,+fx.dataset.i);return}
  const nf=e.target.closest('[data-nofix]');if(nf&&!busy){const m=CH[+nf.dataset.nofix];m.fx=null;m.content=m.content.replace(/\[\[FIX:\w+\]\]/g,'');drawChat();return}
