@@ -43,7 +43,7 @@ th{background:#00173a;color:#fff;text-align:start;font-size:13px;font-weight:600
 #gate button{width:100%;justify-content:center;font-weight:600}
 #gate .ms{display:inline-grid;grid-template-columns:9px 9px;gap:2px}#gate .ms i{width:9px;height:9px;display:block}
 #gate .dn{font-size:13px;color:#ffc46b;border:1px solid #6b4a10;border-radius:10px;padding:10px 12px;margin:18px 0 0;text-align:start}
-.sob{min-height:36px;padding:4px 14px;font-size:14px;background:transparent;color:#fff;border-color:#444}.sob:hover{background:#1a1a1a}#nv a[hidden]{display:none!important}.rolec{align-self:center;font-size:12px;padding:4px 10px;border-radius:12px;border:1px solid #444;color:#a7adb6;white-space:nowrap}.rolec.it{background:#e90202;border-color:#e90202;color:#fff}
+.sob{min-height:36px;padding:4px 14px;font-size:14px;background:transparent;color:#fff;border-color:#444}.sob:hover{background:#1a1a1a}#nv a[hidden]{display:none!important}.ffor{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 12px}.ffor legend{padding:0 6px;font-weight:600}.rad{display:inline-flex;align-items:center;gap:8px;margin:6px 18px 6px 0;font-weight:400;cursor:pointer}.rad input{width:18px;height:18px}#fother[hidden],#fappw[hidden],#fappow[hidden]{display:none}.rolec{align-self:center;font-size:12px;padding:4px 10px;border-radius:12px;border:1px solid #444;color:#a7adb6;white-space:nowrap}.rolec.it{background:#e90202;border-color:#e90202;color:#fff}
 </style>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt"><div class="gc"><img src="logo.png" alt="Response Plus Holding PJSC"><h1 id="gt">IT Hub</h1><p>For RPM staff. Please sign in with your RPM work account.</p>
 <button class="p" id="gin" type="button" data-role="staff"><span class="ms" aria-hidden="true"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span>Sign in as staff</button><button class="p" id="gin2" type="button" data-role="it" style="margin-top:10px;background:#fff;color:#000"><span class="ms" aria-hidden="true"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span>Sign in as IT staff</button>
@@ -187,10 +187,11 @@ const STC={new:'',prog:'w',wait:'r',done:'ok'};
 const ME='Demo User';
 const isIT=()=>{try{return sessionStorage.getItem('itHubRole')==='it'}catch(e){return false}};
 const SAMPLE=[
+ {id:'IT-1043',by:'Demo User',for:{n:'Hassan (crew, Team 1)',id:'403912',ph:''},dept:'SSSD Patient Transfers',cat:'Access / password',pri:'H',sub:'Reset password: locked out of the crew tablet',det:'Hassan cannot sign in to the Team 1 tablet after 3 wrong passwords. Please unlock and reset.',st:'new',to:'',at:'2026-12-07 06:50',log:[]},
  {id:'IT-1042',by:'Demo User',dept:'SSSD Patient Transfers',cat:'Teams / SharePoint',pri:'N',sub:'Add 3 OCC staff to the SSSD Transfers site',det:'Please give edit access to the three new OCC dispatchers.',st:'prog',to:'IT Support',at:'2026-12-05 09:12',log:[['2026-12-05 10:30','IT Support','Two added; waiting for the third email address.']]},
  {id:'IT-1041',by:'Events coordinator',dept:'RPM Events',cat:'Laptop / PC',pri:'H',sub:'Event laptop will not start',det:'Laptop for the Dubai 7s medical desk shows a black screen.',st:'new',to:'',at:'2026-12-05 08:40',log:[]},
  {id:'IT-1039',by:'Crew member',dept:'SSSD Patient Transfers',cat:'Phone / tablet',pri:'U',sub:'Crew tablet not syncing ePCR',det:'Team 2 tablet cannot upload PCRs since this morning.',st:'wait',to:'IT Support',at:'2026-12-04 07:05',log:[['2026-12-04 07:40','IT Support','Please restart the tablet and send a photo of the error.']]},
- {id:'IT-1036',by:'Demo User',dept:'SSSD Patient Transfers',cat:'Software / app',pri:'N',sub:'Upload SSSD Patient Transfers package',det:'Upload the .sppkg to the App Catalog and create the site.',st:'done',to:'IT Support',at:'2026-12-05 06:30',log:[['2026-12-05 11:00','IT Support','Deployed. Site created; you are site owner.']]},
+ {id:'IT-1036',by:'Demo User',dept:'SSSD Patient Transfers',cat:'Software / app',app:'SSSD Patient Transfers',pri:'N',sub:'Upload SSSD Patient Transfers package',det:'Upload the .sppkg to the App Catalog and create the site.',st:'done',to:'IT Support',at:'2026-12-05 06:30',log:[['2026-12-05 11:00','IT Support','Deployed. Site created; you are site owner.']]},
  {id:'IT-1033',by:'EMS manager',dept:'EMS',cat:'Email / Outlook',pri:'L',sub:'Shared mailbox for event bookings',det:'Create events@ shared mailbox for the coordinators.',st:'done',to:'IT Manager',at:'2026-12-02 12:15',log:[['2026-12-03 09:00','IT Manager','Created and shared with the events team.']]}];
 let T;try{T=JSON.parse(localStorage.getItem('itHubT')||'null')}catch(e){}
 if(!Array.isArray(T))T=SAMPLE.map(x=>({...x,log:[...x.log]}));
@@ -224,6 +225,23 @@ const APPS=[
  {n:'SharePoint',d:'RPM sites, documents and lists.',u:'',o:'IT',g:'Microsoft 365'},
  {n:'RPM website',d:'Public website, news and the HRMS link.',u:'https://rpm.ae',o:'Marketing',g:'Company'}];
 
+const ORG_DEPTS={
+ 'EMS':['Ambulance crews','Event medical','Airport (ZIA)','Industrial sites','Training'],
+ 'Operations':['SSSD Patient Transfers','RPM Events','Projects','Scheduling'],
+ 'OCC (Operations Control Centre)':['Dispatch','Call register','Day shift','Night shift'],
+ 'Clinical / Medical':['Clinics','Nursing','Medical director office','Pharmacy and stores'],
+ 'Fleet':['Ambulances','Workshop','Equipment'],
+ 'HR':['Recruitment','Payroll','Staff services'],
+ 'Finance':['Accounts','Billing and insurance','Procurement'],
+ 'Quality / HSE':['Quality','Health and safety','Compliance'],
+ 'IT':['Support','Systems'],
+ 'Business development':['Sales','Marketing'],
+ 'Management':['Executive office','Admin']};
+const ORG_APPS=[
+ ['RPM systems',['SSSD Patient Transfers','RPM Events','OCC Call Register','CAD Platform (UAT)','Event Staff Availability','EMS Hub','IT Hub','ePCR (crew tablets)','HRMS (staff portal)']],
+ ['Microsoft 365',['Outlook','Microsoft Teams','Microsoft Copilot','SharePoint','OneDrive','Word','Excel','PowerPoint','Microsoft Forms','Microsoft Authenticator']],
+ ['Other software',['Adobe Acrobat Reader','Web browser (Edge or Chrome)','Printer or scanner software','Antivirus or security']]];
+
 let NEWS=[
  {d:'2026-12-05',k:'w',t:'SSSD Patient Transfers app is live',b:'The SSSD team now uses the new SharePoint app instead of the Excel file.'},
  {d:'2026-12-04',k:'r',t:'Phishing warning',b:'Fake "Microsoft password expiry" emails are going around. Do not click; report them.'},
@@ -232,7 +250,7 @@ const CONTACTS=[['IT Manager','IT department'],['IT Support','SharePoint and app
 
 let view='home',flt='open',q='',gq='',sel=null;
 const open=()=>T.filter(t=>t.st!=='done');
-const row=(t,admin)=>`<tr><td><b>${esc(t.id)}</b><div class="note">${esc(t.at)}</div></td><td>${esc(t.sub)}<div class="note">${esc(t.cat)}${admin?' · '+esc(t.by)+' · '+esc(t.dept):''}</div></td><td><span class="tag ${t.pri==='U'||t.pri==='H'?'r':''}">${esc(PRI[t.pri].split(' –')[0])}</span></td><td><span class="tag ${STC[t.st]}">${ST[t.st]}</span></td><td>${esc(t.to||'–')}</td><td><button data-open="${esc(t.id)}">Open</button></td></tr>`;
+const row=(t,admin)=>`<tr><td><b>${esc(t.id)}</b><div class="note">${esc(t.at)}</div></td><td>${esc(t.sub)}<div class="note">${esc(t.cat)}${t.app?': '+esc(t.app):''}${t.for?' · for '+esc(t.for.n)+(admin?' (raised by '+esc(t.by)+')':''):admin?' · '+esc(t.by):''}${admin?' · '+esc(t.dept):''}</div></td><td><span class="tag ${t.pri==='U'||t.pri==='H'?'r':''}">${esc(PRI[t.pri].split(' –')[0])}</span></td><td><span class="tag ${STC[t.st]}">${ST[t.st]}</span></td><td>${esc(t.to||'–')}</td><td><button data-open="${esc(t.id)}">Open</button></td></tr>`;
 const table=(L,admin)=>L.length?`<div class="scroll"><table class="stack"><thead><tr><th>Request</th><th>Subject</th><th>Priority</th><th>Status</th><th>With</th><th></th></tr></thead><tbody>${L.map(t=>row(t,admin)).join('')}</tbody></table></div>`:'<div class="card note">No requests here.</div>';
 
 
@@ -302,16 +320,21 @@ const VIEWS={
  <p class="note" id="aimg"></p><p class="note"><span class="sim">DEMO</span> In the live version the answers come from RPM's own AI. Never type passwords, codes or patient information. The AI helper can make mistakes: if a step looks risky, stop and send it to IT.</p>`,
  health:()=>`<h1>Laptop health check</h1><p class="sub">Find and fix common laptop problems in one click, before they slow you down.</p><div id="hc"></div>`,
  new:()=>`<h1>Request help</h1><p class="sub">Tell IT what you need. You will see the progress under My requests.</p>
- <form id="nf" class="card form"><div class="grid2"><div><label for="fdept">Your department</label><input id="fdept" required placeholder="e.g. SSSD Patient Transfers"></div>
+ <form id="nf" class="card form"><fieldset class="ffor"><legend>Who is this request for?</legend><label class="rad"><input type="radio" name="ffor" value="m" checked> Me</label><label class="rad"><input type="radio" name="ffor" value="o"> Another employee (I am raising it for them)</label></fieldset>
+ <div id="fother" class="grid2" hidden><div><label for="fon">Employee name</label><input id="fon" maxlength="80" placeholder="e.g. Ahmed Ali"></div><div><label for="foid">Employee ID or work email</label><input id="foid" maxlength="80" placeholder="e.g. 403909 or ahmed.a@rpm.ae"></div><div><label for="foph">Their mobile (optional)</label><input id="foph" maxlength="20" inputmode="tel" placeholder="e.g. 050 123 4567"></div><div><p class="note" style="margin-top:28px">IT will contact the employee directly. You both see the request: you under My requests.</p></div></div>
+ <div class="grid2"><div><label for="fdept">Department</label><select id="fdept" required><option value="">Choose the department…</option>${Object.keys(ORG_DEPTS).map(d=>`<option>${esc(d)}</option>`).join('')}</select></div>
+ <div><label for="fsec">Section</label><input id="fsec" list="fsecl" maxlength="80" placeholder="Choose or type the section"><datalist id="fsecl"></datalist></div></div>
+ <div class="grid2">
  <div><label for="fcat">What is it about?</label><select id="fcat">${CATS.map(c=>`<option>${c}</option>`).join('')}</select></div></div>
+ <div id="fappw" class="grid2" hidden><div><label for="fapp">Which app?</label><select id="fapp"><option value="">Choose the app…</option>${ORG_APPS.map(([g,L])=>`<optgroup label="${esc(g)}">${L.map(a=>`<option>${esc(a)}</option>`).join('')}</optgroup>`).join('')}<option value="other">Other: not in the list</option></select></div><div id="fappow" hidden><label for="fappo">App name</label><input id="fappo" maxlength="80" placeholder="Type the app name"></div></div>
  <label for="fsub">Subject</label><input id="fsub" required maxlength="120" placeholder="e.g. Outlook will not open">
  <label for="fdet">Details</label><textarea id="fdet" rows="5" required placeholder="What happened, since when, and any error message"></textarea>
  <label for="fpri">How urgent?</label><select id="fpri">${Object.entries(PRI).map(([k,v])=>`<option value="${k}"${k==='N'?' selected':''}>${v}</option>`).join('')}</select>
  <label for="ffile">Photo or screenshot (optional)</label><input id="ffile" type="file" accept="image/*,.pdf">
  <p class="note">Never attach patient records. A photo of the error is enough.</p>
  <div class="bar"><button class="p ar" type="submit">Send to IT</button><a class="btn" href="#home">Cancel</a></div></form>`,
- mine:()=>`<h1>My requests</h1><p class="sub">Requests you sent, newest first.</p>${table(T.filter(t=>t.by===ME).sort((a,b)=>b.at.localeCompare(a.at)))}<div class="bar"><a class="btn p ar" href="#new">New request</a></div>`,
- queue:()=>{const L=T.filter(t=>(flt==='all'||(flt==='open'?t.st!=='done':t.st===flt))&&(!q||(t.id+t.sub+t.by+t.dept+t.cat).toLowerCase().includes(q))).sort((a,b)=>('UHNL'.indexOf(a.pri)-'UHNL'.indexOf(b.pri))||a.at.localeCompare(b.at));
+ mine:()=>`<h1>My requests</h1><p class="sub">Requests you sent, for yourself or for your team members, newest first.</p>${table(T.filter(t=>t.by===ME).sort((a,b)=>b.at.localeCompare(a.at)))}<div class="bar"><a class="btn p ar" href="#new">New request</a></div>`,
+ queue:()=>{const L=T.filter(t=>(flt==='all'||(flt==='open'?t.st!=='done':t.st===flt))&&(!q||(t.id+t.sub+t.by+t.dept+t.cat+(t.for?t.for.n+t.for.id:'')+(t.app||'')).toLowerCase().includes(q))).sort((a,b)=>('UHNL'.indexOf(a.pri)-'UHNL'.indexOf(b.pri))||a.at.localeCompare(b.at));
   const c=k=>T.filter(t=>t.st===k).length;
   return`<h1>IT queue</h1><p class="sub">All requests, most urgent first. Only IT staff see this page.</p>
   <div class="kpis"><div class="kpi"><b>${c('new')}</b><span>new, not assigned</span></div><div class="kpi"><b>${c('prog')}</b><span>in progress</span></div><div class="kpi"><b>${c('wait')}</b><span>waiting for the user</span></div><div class="kpi"><b>${open().filter(t=>t.pri==='U'||t.pri==='H').length}</b><span>high or urgent open</span></div></div>
@@ -325,7 +348,7 @@ const VIEWS={
  <details class="card"><summary style="cursor:pointer;font-weight:600">Post news (IT staff)</summary><form id="pn"><label for="nt">Title</label><input id="nt" required><label for="nb">Message</label><textarea id="nb" rows="3" required></textarea><label for="nk">Type</label><select id="nk"><option value="">Information</option><option value="w">Change</option><option value="r">Warning or outage</option></select><div class="bar"><button class="p">Post</button></div></form></details></div>
  <div><h2>Who to contact</h2><div class="card">${CONTACTS.map(([n,r])=>`<p style="margin:0 0 12px"><b>${esc(n)}</b><br><span class="note">${esc(r)}</span><br><span class="note">Phone and email: to be added</span></p>`).join('')}
  <p style="margin:0"><b>Always first:</b> send a request through <a href="#new">Request help</a> so nothing is lost. For an urgent problem that stops operations, call IT after sending it.</p></div></div></div>`,
- req:()=>{const t=T.find(x=>x.id===sel);if(!t)return VIEWS.queue();return`<h1>${esc(t.id)} · ${esc(t.sub)}</h1><p class="sub">${esc(t.by)} · ${esc(t.dept)} · ${esc(t.cat)} · sent ${esc(t.at)}</p>
+ req:()=>{const t=T.find(x=>x.id===sel);if(!t)return VIEWS.queue();return`<h1>${esc(t.id)} · ${esc(t.sub)}</h1><p class="sub">${t.for?'For '+esc(t.for.n)+' ('+esc(t.for.id)+(t.for.ph?', '+esc(t.for.ph):'')+') · raised by '+esc(t.by):esc(t.by)} · ${esc(t.dept)} · ${esc(t.cat)}${t.app?': '+esc(t.app):''} · sent ${esc(t.at)}</p>
  <div class="grid2"><div class="card"><b>Details</b><p style="white-space:pre-wrap">${esc(t.det)}</p><b>Updates</b>${t.log.length?t.log.map(([d,w,m])=>`<div class="thread"><span class="note">${esc(d)} · ${esc(w)}</span><br>${esc(m)}</div>`).join(''):'<p class="note">No updates yet.</p>'}
  <form id="cf"><label for="cm">Add an update</label><textarea id="cm" rows="2" required></textarea><div class="bar"><button>Add update</button></div></form></div>
  <div class="card"><b>Status</b>${isIT()?'':'<p class="note">Only IT staff can change the status or who it is assigned to.</p>'}<label for="rs">Status</label><select id="rs"${isIT()?'':' disabled'}>${Object.entries(ST).map(([k,v])=>`<option value="${k}"${k===t.st?' selected':''}>${v}</option>`).join('')}</select>
@@ -415,7 +438,7 @@ V.addEventListener('click',e=>{const kp=e.target.closest('[data-kp]');if(kp){KPE
  const nf=e.target.closest('[data-nofix]');if(nf&&!busy){const m=CH[+nf.dataset.nofix];m.fx=null;m.content=m.content.replace(/\[\[FIX:\w+\]\]/g,'');drawChat();return}
  const a=e.target.closest('[data-ai]');if(a&&!busy){const k=a.dataset.ai;if(k==='ok'){AIS.fixed++;saveAIS();CH[CH.length-1].end=1;CH.push({role:'assistant',content:'Great, glad it is working again. No IT request is needed. You can close this page.',end:1});drawChat()}else if(k==='no')next();else{a.textContent='Sending…';toIT()}return}
  const b=e.target.closest('[data-open]');if(b){back=view;sel=b.dataset.open;location.hash='req';render();return}if(e.target.id==='bk'){location.hash=back}});
-V.addEventListener('change',e=>{if(e.target.id==='ai_img'){pimg=e.target.files[0]||null;$('#aimg').textContent=pimg?'Photo ready to send: '+pimg.name:'';return}const t=T.find(x=>x.id===sel);
+V.addEventListener('change',e=>{if(e.target.id==='fdept'){$('#fsecl').innerHTML=(ORG_DEPTS[e.target.value]||[]).map(x=>`<option value="${esc(x)}">`).join('');$('#fsec').value='';return}if(e.target.id==='fcat'){const sw=e.target.value==='Software / app';$('#fappw').hidden=!sw;$('#fapp').required=sw;if(!sw){$('#fapp').value='';$('#fappow').hidden=true;$('#fappo').required=false}return}if(e.target.id==='fapp'){const o=e.target.value==='other';$('#fappow').hidden=!o;$('#fappo').required=o;if(o)$('#fappo').focus();return}if(e.target.name==='ffor'){const o=e.target.value==='o';$('#fother').hidden=!o;$('#fon').required=o;$('#foid').required=o;if(o)$('#fon').focus();return}if(e.target.id==='ai_img'){pimg=e.target.files[0]||null;$('#aimg').textContent=pimg?'Photo ready to send: '+pimg.name:'';return}const t=T.find(x=>x.id===sel);
  if(e.target.id==='qf'){flt=e.target.value;render()}
  else if(t&&isIT()&&e.target.id==='rs'){t.st=e.target.value;t.log.push([now(),'IT','Status changed to '+ST[t.st]+'.']);save();render()}
  else if(t&&isIT()&&e.target.id==='ra'){t.to=e.target.value;if(t.to&&t.st==='new')t.st='prog';t.log.push([now(),'IT',t.to?'Assigned to '+t.to+'.':'Unassigned.']);save();render()}});
@@ -423,7 +446,7 @@ V.addEventListener('keydown',e=>{if(e.target.id==='aq'&&e.key==='Enter'&&!e.shif
 V.addEventListener('input',e=>{if(e.target.id==='qs'||e.target.id==='gs'){const id=e.target.id,pos=e.target.selectionStart;if(id==='qs')q=e.target.value.toLowerCase();else gq=e.target.value.toLowerCase();render();const n=$('#'+id);n.focus();n.setSelectionRange(pos,pos)}});
 V.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
  if(f.id==='af'){const t=$('#aq').value.trim();if(!t&&!pimg||busy)return;const im=pimg;pimg=null;$('#aimg').textContent='';$('#aq').value='';ask(t||'Here is a photo of the problem.',im);return}
- if(f.id==='nf'){const n=Math.max(...T.map(t=>+t.id.slice(3)))+1;const r={id:'IT-'+n,by:ME,dept:$('#fdept').value.trim(),cat:$('#fcat').value,pri:$('#fpri').value,sub:$('#fsub').value.trim(),det:$('#fdet').value.trim()+($('#ffile').files[0]?'\n\nAttached: '+$('#ffile').files[0].name:''),st:'new',to:'',at:now(),log:[]};T.unshift(r);save();location.hash='mine';setTimeout(()=>V.insertAdjacentHTML('afterbegin',`<div class="msg">Sent. Your request number is <b>${esc(r.id)}</b>.</div>`),0)}
+ if(f.id==='nf'){const oth=(V.querySelector('input[name=ffor]:checked')||{}).value==='o';if(oth&&(!$('#fon').value.trim()||!$('#foid').value.trim())){($('#fon').value.trim()?$('#foid'):$('#fon')).focus();return}const n=Math.max(...T.map(t=>+t.id.slice(3)))+1;const r={id:'IT-'+n,by:ME,for:oth?{n:$('#fon').value.trim(),id:$('#foid').value.trim(),ph:$('#foph').value.trim()}:null,app:$('#fcat').value==='Software / app'?($('#fapp').value==='other'?$('#fappo').value.trim():$('#fapp').value):'',dept:$('#fdept').value+($('#fsec').value.trim()?' / '+$('#fsec').value.trim():''),cat:$('#fcat').value,pri:$('#fpri').value,sub:$('#fsub').value.trim(),det:$('#fdet').value.trim()+($('#ffile').files[0]?'\n\nAttached: '+$('#ffile').files[0].name:''),st:'new',to:'',at:now(),log:[]};T.unshift(r);save();location.hash='mine';setTimeout(()=>V.insertAdjacentHTML('afterbegin',`<div class="msg">Sent${r.for?' for <b>'+esc(r.for.n)+'</b>':''}. The request number is <b>${esc(r.id)}</b>.</div>`),0)}
  else if(f.id==='cf'){const t=T.find(x=>x.id===sel);t.log.push([now(),isIT()?'IT':ME,$('#cm').value.trim()]);save();render()}
  else if(f.id==='pn'){const d=new Date();NEWS.unshift({d:d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),k:$('#nk').value,t:$('#nt').value.trim(),b:$('#nb').value.trim()});render()}});
 render();
