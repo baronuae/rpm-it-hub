@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T18:58:33+00:00",
+ "updated": "2026-12-07T01:00:00+00:00",
  "items": [
+  {
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "date": "2026-12-06T21:27:55+00:00"
+  },
+  {
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "date": "2026-12-06T21:01:30+00:00"
+  },
   {
    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
    "source": "BleepingComputer",
@@ -12,18 +24,6 @@
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
    "date": "2026-12-06T17:23:14+00:00"
-  },
-  {
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "date": "2026-12-06T15:13:25+00:00"
-  },
-  {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "date": "2026-12-05T20:33:30+00:00"
   },
   {
    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
