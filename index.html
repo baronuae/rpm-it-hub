@@ -43,14 +43,14 @@ th{background:#00173a;color:#fff;text-align:start;font-size:13px;font-weight:600
 #gate button{width:100%;justify-content:center;font-weight:600}
 #gate .ms{display:inline-grid;grid-template-columns:9px 9px;gap:2px}#gate .ms i{width:9px;height:9px;display:block}
 #gate .dn{font-size:13px;color:#ffc46b;border:1px solid #6b4a10;border-radius:10px;padding:10px 12px;margin:18px 0 0;text-align:start}
-.sob{min-height:36px;padding:4px 14px;font-size:14px;background:transparent;color:#fff;border-color:#444}.sob:hover{background:#1a1a1a}
+.sob{min-height:36px;padding:4px 14px;font-size:14px;background:transparent;color:#fff;border-color:#444}.sob:hover{background:#1a1a1a}#nv a[hidden]{display:none!important}.rolec{align-self:center;font-size:12px;padding:4px 10px;border-radius:12px;border:1px solid #444;color:#a7adb6;white-space:nowrap}.rolec.it{background:#e90202;border-color:#e90202;color:#fff}
 </style>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt"><div class="gc"><img src="logo.png" alt="Response Plus Holding PJSC"><h1 id="gt">IT Hub</h1><p>For RPM staff. Please sign in with your RPM work account.</p>
-<button class="p" id="gin" type="button"><span class="ms" aria-hidden="true"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span>Sign in with your RPM Microsoft account</button>
-<div class="dn"><b>Demo website.</b> No password is asked here: the button simply lets you in. In the live version on rpm.ae, this button opens the normal Microsoft sign-in (the same as Outlook and Teams). All requests and names are sample data.</div></div></div>
+<button class="p" id="gin" type="button" data-role="staff"><span class="ms" aria-hidden="true"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span>Sign in as staff</button><button class="p" id="gin2" type="button" data-role="it" style="margin-top:10px;background:#fff;color:#000"><span class="ms" aria-hidden="true"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span>Sign in as IT staff</button>
+<div class="dn"><b>Demo website.</b> No password is asked here: pick how you want to try it. Staff see the self-help tools and their own requests; IT staff also see the IT queue, every request and the KPIs. In the live version on rpm.ae there is one Microsoft sign-in (the same as Outlook and Teams), and IT access comes from the person's IT group in Microsoft 365, so nobody can choose it themselves. All requests and names are sample data.</div></div></div>
 <script>{const g=document.getElementById('gate');let ok=false;try{ok=sessionStorage.getItem('itHubIn')==='1'}catch(e){}if(ok)g.hidden=true;
-document.getElementById('gin').addEventListener('click',()=>{try{sessionStorage.setItem('itHubIn','1')}catch(e){}g.hidden=true});
-addEventListener('click',e=>{if(e.target.id==='so'){try{sessionStorage.removeItem('itHubIn')}catch(x){}g.hidden=false;location.hash='home'}})}</script>
+['gin','gin2'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{try{sessionStorage.setItem('itHubIn','1');sessionStorage.setItem('itHubRole',e.currentTarget.dataset.role)}catch(x){}g.hidden=true;dispatchEvent(new HashChangeEvent('hashchange'))}));
+addEventListener('click',e=>{if(e.target.id==='so'){try{sessionStorage.removeItem('itHubIn');sessionStorage.removeItem('itHubRole')}catch(x){}g.hidden=false;location.hash='home'}})}</script>
 <style>
 header{background:#000;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:18px max(2.4vw,14px);position:relative;border-bottom:1px solid #151515}
 header img{height:44px;width:auto;display:block}
@@ -66,7 +66,7 @@ main{max-width:1240px;margin:0 auto;padding:26px max(2.4vw,14px) 60px}
 @media(max-width:820px){.hot{position:static;border-radius:10px;padding:6px 14px}header .t{display:none}}
 </style>
 <header><a href="#home"><img src="logo.png" alt="Response Plus Holding PJSC"></a><span class="t"><b>IT Hub</b><small>IT Department</small></span><span class="sp"></span>
-<nav id="nv"><a href="#home">Home</a><a href="#ai">AI helper</a><a href="#health">Health check</a><a href="#new">Request help</a><a href="#mine">My requests</a><a href="#kpi">KPIs</a><a href="#guides">Guides & AI</a><a href="#apps">RPM apps</a><a href="#news">News</a><button id="so" class="sob" type="button">Sign out</button></nav>
+<nav id="nv"><a href="#home">Home</a><a href="#ai">AI helper</a><a href="#health">Health check</a><a href="#new">Request help</a><a href="#mine">My requests</a><a href="#queue" data-it="1">IT queue</a><a href="#kpi" data-it="1">KPIs</a><a href="#guides">Guides & AI</a><a href="#apps">RPM apps</a><a href="#news">News</a><span id="rolec" class="rolec"></span><button id="so" class="sob" type="button">Sign out</button></nav>
 <a class="hot" href="#new"><small>IT help for RPM staff</small><b>Request help</b></a></header>
 <div class="band" id="band"><h1 id="bt">IT Hub</h1><p id="bs"></p></div>
 <style>
@@ -185,6 +185,7 @@ const PRI={L:'Low – when you can',N:'Normal – today',H:'High – my work is 
 const ST={new:'New',prog:'In progress',wait:'Waiting for you',done:'Done'};
 const STC={new:'',prog:'w',wait:'r',done:'ok'};
 const ME='Demo User';
+const isIT=()=>{try{return sessionStorage.getItem('itHubRole')==='it'}catch(e){return false}};
 const SAMPLE=[
  {id:'IT-1042',by:'Demo User',dept:'SSSD Patient Transfers',cat:'Teams / SharePoint',pri:'N',sub:'Add 3 OCC staff to the SSSD Transfers site',det:'Please give edit access to the three new OCC dispatchers.',st:'prog',to:'IT Support',at:'2026-12-05 09:12',log:[['2026-12-05 10:30','IT Support','Two added; waiting for the third email address.']]},
  {id:'IT-1041',by:'Events coordinator',dept:'RPM Events',cat:'Laptop / PC',pri:'H',sub:'Event laptop will not start',det:'Laptop for the Dubai 7s medical desk shows a black screen.',st:'new',to:'',at:'2026-12-05 08:40',log:[]},
@@ -289,10 +290,11 @@ function kpiView(){
  <p class="note">Target times: urgent 1 h to respond / 4 h to solve, high 2 h / 8 h, normal 4 h / 1 day, low 8 h / 3 days. IT can change them.</p>`}
 const VIEWS={
  kpi:()=>kpiView(),
+ noaccess:()=>`<h1>IT staff only</h1><p class="sub">This page is for the IT team.</p><div class="card"><p>You are signed in as staff. You can follow your own requests under <a href="#mine">My requests</a>, or get help straight away from the <a href="#ai">AI helper</a>.</p></div>`,
  home:()=>`<div class="alerts">${NEWS.filter(n=>n.k).slice(0,2).map(n=>`<div class="al"><b>${esc(n.t)}.</b> ${esc(n.b)}</div>`).join('')}</div>
  <a class="aihero" href="#ai"><span class="ic">${ICON.ai}</span><span><b>Fix it yourself with the AI helper</b><span>Laptop, Wi-Fi, Outlook, Teams or printer problem? Get step-by-step help or a one-click automatic fix, any time. If it can't be fixed, it sends the problem to IT for you.</span></span><span class="go">Start →</span></a>
  <a class="aihero" href="#health" style="border-inline-start-color:#3cd0ff"><span class="ic">${ICON.health}</span><span><b>Check my laptop</b><span>One click checks updates, security, storage and junk files, then fixes what it can. Things only IT can decide go to IT.</span></span><span class="go" style="background:#fff;color:#000">Check now →</span></a>
- <div class="home">${[['new','help','Request help','Report a problem or ask for access'],['mine','mine','My requests','Track what you asked for',T.filter(t=>t.by===ME&&t.st!=='done').length],['queue','queue','IT queue','For IT staff: assign and close',open().length],['kpi','health','IT KPIs','Speed, service level and self-help'],['guides','guides','Guides & AI','How-tos, AI playbook, security'],['apps','apps','RPM apps','Every RPM system in one place'],['news','news','News & contacts','Updates, outages, who to call']].map(([h,i,b,s,n],k)=>`<a class="tile g${k+1}" href="#${h}"><span class="ic">${ICON[i]}</span><b>${b}</b><small>${s}</small>${n?`<span class="n">${n} open</span>`:''}</a>`).join('')}</div>
+ <div class="home">${[['new','help','Request help','Report a problem or ask for access'],['mine','mine','My requests','Track what you asked for',T.filter(t=>t.by===ME&&t.st!=='done').length],...(isIT()?[['queue','queue','IT queue','Assign, update and close requests',open().length],['kpi','health','IT KPIs','Speed, service level and self-help']]:[]),['guides','guides','Guides & AI','How-tos, AI playbook, security'],['apps','apps','RPM apps','Every RPM system in one place'],['news','news','News & contacts','Updates, outages, who to call']].map(([h,i,b,s,n],k)=>`<a class="tile g${k+1}" href="#${h}"><span class="ic">${ICON[i]}</span><b>${b}</b><small>${s}</small>${n?`<span class="n">${n} open</span>`:''}</a>`).join('')}</div>
  <p class="demo">Demo website with sample requests. The world IT news bar is live. Signed in as ${ME}.</p>`,
  ai:()=>`<h1>AI helper</h1><p class="sub">Describe the problem with your laptop. The AI helper gives you one step at a time. If it can't be fixed, it sends a request to IT with everything already written.</p>
  <div id="chat" class="chat"></div>
@@ -326,8 +328,8 @@ const VIEWS={
  req:()=>{const t=T.find(x=>x.id===sel);if(!t)return VIEWS.queue();return`<h1>${esc(t.id)} · ${esc(t.sub)}</h1><p class="sub">${esc(t.by)} · ${esc(t.dept)} · ${esc(t.cat)} · sent ${esc(t.at)}</p>
  <div class="grid2"><div class="card"><b>Details</b><p style="white-space:pre-wrap">${esc(t.det)}</p><b>Updates</b>${t.log.length?t.log.map(([d,w,m])=>`<div class="thread"><span class="note">${esc(d)} · ${esc(w)}</span><br>${esc(m)}</div>`).join(''):'<p class="note">No updates yet.</p>'}
  <form id="cf"><label for="cm">Add an update</label><textarea id="cm" rows="2" required></textarea><div class="bar"><button>Add update</button></div></form></div>
- <div class="card"><b>Status</b><label for="rs">Status</label><select id="rs">${Object.entries(ST).map(([k,v])=>`<option value="${k}"${k===t.st?' selected':''}>${v}</option>`).join('')}</select>
- <label for="ra">Assigned to</label><select id="ra"><option value="">Not assigned</option>${CONTACTS.map(([n])=>`<option${n===t.to?' selected':''}>${esc(n)}</option>`).join('')}</select>
+ <div class="card"><b>Status</b>${isIT()?'':'<p class="note">Only IT staff can change the status or who it is assigned to.</p>'}<label for="rs">Status</label><select id="rs"${isIT()?'':' disabled'}>${Object.entries(ST).map(([k,v])=>`<option value="${k}"${k===t.st?' selected':''}>${v}</option>`).join('')}</select>
+ <label for="ra">Assigned to</label><select id="ra"${isIT()?'':' disabled'}><option value="">Not assigned</option>${CONTACTS.map(([n])=>`<option${n===t.to?' selected':''}>${esc(n)}</option>`).join('')}</select>
  <label>Priority</label><span class="tag ${t.pri==='U'||t.pri==='H'?'r':''}">${esc(PRI[t.pri])}</span><p class="note">Status and assignment are changed by IT staff.</p><div class="bar"><button id="bk">← Back</button></div></div></div>`}};
 
 const FIXES={
@@ -403,7 +405,7 @@ function toIT(){const conv=CH.filter(x=>x.content!=='Thinking…').map(x=>(x.rol
  const r={id:'IT-'+n,by:ME,dept:'',cat:'Laptop / PC',pri:'N',sub:String(first).slice(0,120),det:'Self-help did not fix it.\n\nAI helper chat:\n'+conv,st:'new',to:'',at:now(),log:[[now(),'AI helper','Sent from the AI helper after self-help did not fix it.']]};
  T.unshift(r);save();AIS.esc++;saveAIS();CH[CH.length-1].end=1;CH.push({role:'assistant',content:`I have sent this to IT as request ${r.id}, with the steps we already tried. You can follow it under My requests.`,end:1});drawChat()}
 let back='queue';
-function render(){const h=(location.hash||'#home').slice(1);view=VIEWS[h]&&h!=='req'?h:'home';if(sel&&h==='req')view='req';V.innerHTML=VIEWS[view]();const h1=V.querySelector('h1'),sb=h1&&h1.nextElementSibling&&h1.nextElementSibling.classList.contains('sub')?h1.nextElementSibling:null;
+function render(){const h=(location.hash||'#home').slice(1);view=VIEWS[h]&&h!=='req'&&h!=='noaccess'?h:'home';if(sel&&h==='req')view='req';const it=isIT();if(!it&&(view==='queue'||view==='kpi'))view='noaccess';if(!it&&view==='req'){const t=T.find(x=>x.id===sel);if(!t||t.by!==ME)view='noaccess'}document.querySelectorAll('#nv a[data-it]').forEach(a=>a.hidden=!it);const rc=$('#rolec');if(rc){rc.textContent=it?'IT staff':'Staff';rc.className='rolec'+(it?' it':'')}V.innerHTML=VIEWS[view]();const h1=V.querySelector('h1'),sb=h1&&h1.nextElementSibling&&h1.nextElementSibling.classList.contains('sub')?h1.nextElementSibling:null;
  $('#bt').textContent=h1?h1.textContent:'IT Hub';$('#bs').textContent=sb?sb.textContent:'Ask for help, track your requests, learn the safe way to use AI, and find every RPM system in one place.';h1&&h1.remove();sb&&sb.remove();
  document.querySelectorAll('#nv a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+view));if(view==='ai')drawChat();if(view==='health')drawHealth();const qf=$('#qf');if(qf)qf.value=flt;scrollTo(0,0)}
 addEventListener('hashchange',()=>{if(location.hash!=='#req')sel=null;render()});
@@ -415,14 +417,14 @@ V.addEventListener('click',e=>{const kp=e.target.closest('[data-kp]');if(kp){KPE
  const b=e.target.closest('[data-open]');if(b){back=view;sel=b.dataset.open;location.hash='req';render();return}if(e.target.id==='bk'){location.hash=back}});
 V.addEventListener('change',e=>{if(e.target.id==='ai_img'){pimg=e.target.files[0]||null;$('#aimg').textContent=pimg?'Photo ready to send: '+pimg.name:'';return}const t=T.find(x=>x.id===sel);
  if(e.target.id==='qf'){flt=e.target.value;render()}
- else if(t&&e.target.id==='rs'){t.st=e.target.value;t.log.push([now(),'IT','Status changed to '+ST[t.st]+'.']);save();render()}
- else if(t&&e.target.id==='ra'){t.to=e.target.value;if(t.to&&t.st==='new')t.st='prog';t.log.push([now(),'IT',t.to?'Assigned to '+t.to+'.':'Unassigned.']);save();render()}});
+ else if(t&&isIT()&&e.target.id==='rs'){t.st=e.target.value;t.log.push([now(),'IT','Status changed to '+ST[t.st]+'.']);save();render()}
+ else if(t&&isIT()&&e.target.id==='ra'){t.to=e.target.value;if(t.to&&t.st==='new')t.st='prog';t.log.push([now(),'IT',t.to?'Assigned to '+t.to+'.':'Unassigned.']);save();render()}});
 V.addEventListener('keydown',e=>{if(e.target.id==='aq'&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('#af').requestSubmit()}});
 V.addEventListener('input',e=>{if(e.target.id==='qs'||e.target.id==='gs'){const id=e.target.id,pos=e.target.selectionStart;if(id==='qs')q=e.target.value.toLowerCase();else gq=e.target.value.toLowerCase();render();const n=$('#'+id);n.focus();n.setSelectionRange(pos,pos)}});
 V.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
  if(f.id==='af'){const t=$('#aq').value.trim();if(!t&&!pimg||busy)return;const im=pimg;pimg=null;$('#aimg').textContent='';$('#aq').value='';ask(t||'Here is a photo of the problem.',im);return}
  if(f.id==='nf'){const n=Math.max(...T.map(t=>+t.id.slice(3)))+1;const r={id:'IT-'+n,by:ME,dept:$('#fdept').value.trim(),cat:$('#fcat').value,pri:$('#fpri').value,sub:$('#fsub').value.trim(),det:$('#fdet').value.trim()+($('#ffile').files[0]?'\n\nAttached: '+$('#ffile').files[0].name:''),st:'new',to:'',at:now(),log:[]};T.unshift(r);save();location.hash='mine';setTimeout(()=>V.insertAdjacentHTML('afterbegin',`<div class="msg">Sent. Your request number is <b>${esc(r.id)}</b>.</div>`),0)}
- else if(f.id==='cf'){const t=T.find(x=>x.id===sel);t.log.push([now(),view==='req'&&back==='queue'?'IT':ME,$('#cm').value.trim()]);save();render()}
+ else if(f.id==='cf'){const t=T.find(x=>x.id===sel);t.log.push([now(),isIT()?'IT':ME,$('#cm').value.trim()]);save();render()}
  else if(f.id==='pn'){const d=new Date();NEWS.unshift({d:d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),k:$('#nk').value,t:$('#nt').value.trim(),b:$('#nb').value.trim()});render()}});
 render();
 }
