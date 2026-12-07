@@ -244,8 +244,8 @@ const DEPTS=['SSSD Patient Transfers','RPM Events','EMS','OCC','HR','Finance','O
 let KPER=30;
 const DEMO=(()=>{let x=20261207;const rnd=()=>(x=(x*1103515245+12345)%2147483648)/2147483648;const out=[],base=toD('2026-12-06 18:00');
  for(let i=0;i<260;i++){const ago=rnd()*90*24,at=new Date(base-ago*36e5);const pr='UHNNNNLL'[Math.floor(rnd()*8)],cat=CATS[Math.floor(Math.pow(rnd(),1.4)*CATS.length)],dept=DEPTS[Math.floor(Math.pow(rnd(),1.3)*DEPTS.length)];
-  const fr=SLAF[pr]*(0.2+rnd()*1.4),rs=SLA[pr]*(0.25+rnd()*1.5),fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes());
-  const closed=new Date(+at+rs*36e5),done=closed<base&&rnd()>0.04;
+  const fr=SLAF[pr]*(0.15+Math.pow(rnd(),2)*1.2),rs=SLA[pr]*(0.15+Math.pow(rnd(),2.2)*1.25),fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes());
+  const closed=new Date(+at+rs*36e5),done=closed<base||(ago>SLA[pr]*1.1&&rnd()>0.15);
   out.push({id:'D-'+i,demo:1,cat,dept,pri:pr,at:fmt(at),first:fmt(new Date(+at+fr*36e5)),closed:done?fmt(closed):'',st:done?'done':(rnd()>.5?'prog':'new'),ai:rnd()<.34,csat:done&&rnd()<.6?(rnd()<.78?5:rnd()<.7?4:3):0})}
  return out})();
 function live(){return T.map(t=>{const lg=t.log||[];const first=lg.length?lg[0][0]:'';const closed=t.st==='done'&&lg.length?lg[lg.length-1][0]:'';return{id:t.id,cat:t.cat,dept:t.dept||'Other',pri:t.pri,at:t.at,first,closed,st:t.st,ai:/AI helper/.test(t.det||'')}})}
