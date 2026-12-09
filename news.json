@@ -1,35 +1,53 @@
 {
- "updated": "2026-12-09T05:13:50+00:00",
+ "updated": "2026-12-09T19:13:08+00:00",
  "items": [
   {
-   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-   "date": "2026-12-09T04:52:38+00:00"
+   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "date": "2026-12-09T17:28:54+00:00"
   },
   {
-   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "date": "2026-12-08T22:56:57+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "date": "2026-12-09T15:52:58+00:00"
   },
   {
-   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-   "date": "2026-12-08T22:26:09+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+   "date": "2026-12-09T15:01:11+00:00"
   },
   {
-   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-   "date": "2026-12-08T21:55:55+00:00"
+   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "date": "2026-12-09T14:54:01+00:00"
   },
   {
-   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "date": "2026-12-09T14:27:04+00:00"
+  },
+  {
+   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "date": "2026-12-09T12:40:00+00:00"
+  },
+  {
+   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "date": "2026-12-08T20:55:48+00:00"
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "date": "2026-12-09T11:56:28+00:00"
+  },
+  {
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "date": "2026-12-09T11:00:00+00:00"
   },
   {
    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -42,24 +60,6 @@
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
    "date": "2026-12-08T19:31:32+00:00"
-  },
-  {
-   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "date": "2026-12-08T16:41:03+00:00"
-  },
-  {
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "date": "2026-12-08T13:31:48+00:00"
-  },
-  {
-   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "date": "2026-12-08T12:50:20+00:00"
   },
   {
    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
