@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-13T00:46:01+00:00",
+ "updated": "2026-12-13T13:59:48+00:00",
  "items": [
+  {
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "date": "2026-12-13T06:14:43+00:00"
+  },
   {
    "title": "EVE Online data breach exposes players' real-world identities",
    "source": "BleepingComputer",
@@ -36,12 +42,6 @@
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
    "date": "2026-12-12T10:10:06+00:00"
-  },
-  {
-   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "date": "2026-12-12T09:44:28+00:00"
   },
   {
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
