@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-12T08:54:40+00:00",
+ "updated": "2026-12-13T00:46:01+00:00",
  "items": [
+  {
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "date": "2026-12-12T17:50:56+00:00"
+  },
+  {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "date": "2026-12-12T15:16:54+00:00"
+  },
+  {
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "date": "2026-12-12T14:10:19+00:00"
+  },
+  {
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "date": "2026-12-12T11:48:35+00:00"
+  },
+  {
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "date": "2026-12-12T10:53:27+00:00"
+  },
+  {
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "date": "2026-12-12T10:10:06+00:00"
+  },
+  {
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "date": "2026-12-12T09:44:28+00:00"
+  },
   {
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
    "source": "Microsoft Security",
@@ -26,52 +68,10 @@
    "date": "2026-12-11T20:16:48+00:00"
   },
   {
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "date": "2026-12-11T19:28:28+00:00"
-  },
-  {
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "date": "2026-12-11T18:20:25+00:00"
-  },
-  {
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "date": "2026-12-11T17:48:35+00:00"
-  },
-  {
    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
    "date": "2026-12-11T17:00:00+00:00"
-  },
-  {
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "date": "2026-12-11T16:41:37+00:00"
-  },
-  {
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "date": "2026-12-11T13:37:18+00:00"
-  },
-  {
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "date": "2026-12-11T12:40:00+00:00"
-  },
-  {
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "date": "2026-12-11T12:00:03+00:00"
   },
   {
    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
