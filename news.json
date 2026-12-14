@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-13T13:59:48+00:00",
+ "updated": "2026-12-14T04:54:10+00:00",
  "items": [
+  {
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "date": "2026-12-13T15:26:13+00:00"
+  },
   {
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
    "source": "The Hacker News",
@@ -60,12 +66,6 @@
    "source": "Ars Technica",
    "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
    "date": "2026-12-11T21:21:37+00:00"
-  },
-  {
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "date": "2026-12-11T20:16:48+00:00"
   },
   {
    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
