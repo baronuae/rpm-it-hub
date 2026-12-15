@@ -1,59 +1,65 @@
 {
- "updated": "2026-12-14T21:52:37+00:00",
+ "updated": "2026-12-15T15:52:55+00:00",
  "items": [
   {
-   "title": "Official Windows Mailbird installer compromised to push malware",
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "date": "2026-12-14T20:59:49+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "date": "2026-12-15T15:01:11+00:00"
   },
   {
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "date": "2026-12-15T14:27:17+00:00"
+  },
+  {
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "date": "2026-12-15T12:40:00+00:00"
+  },
+  {
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "date": "2026-12-15T12:35:00+00:00"
+  },
+  {
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "date": "2026-12-14T19:32:22+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "date": "2026-12-15T11:14:19+00:00"
+  },
+  {
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "date": "2026-12-15T11:00:00+00:00"
+  },
+  {
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "date": "2026-12-15T09:54:27+00:00"
+  },
+  {
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "date": "2026-12-15T08:55:30+00:00"
+  },
+  {
+   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "date": "2026-12-14T21:38:06+00:00"
   },
   {
    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
    "date": "2026-12-14T18:45:07+00:00"
-  },
-  {
-   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "date": "2026-12-14T17:01:55+00:00"
-  },
-  {
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "date": "2026-12-14T16:52:05+00:00"
-  },
-  {
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "date": "2026-12-14T16:36:17+00:00"
-  },
-  {
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "date": "2026-12-14T15:37:39+00:00"
-  },
-  {
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "date": "2026-12-14T15:01:11+00:00"
-  },
-  {
-   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "date": "2026-12-14T13:16:33+00:00"
   },
   {
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
@@ -78,12 +84,6 @@
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
    "date": "2026-12-11T17:00:00+00:00"
-  },
-  {
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "date": "2026-12-10T21:02:53+00:00"
   }
  ]
 }
