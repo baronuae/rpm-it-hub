@@ -1,53 +1,59 @@
 {
- "updated": "2026-12-15T15:52:55+00:00",
+ "updated": "2026-12-16T07:34:41+00:00",
  "items": [
   {
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "date": "2026-12-15T15:01:11+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "date": "2026-12-16T07:19:18+00:00"
   },
   {
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "date": "2026-12-15T14:27:17+00:00"
+   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "date": "2026-12-16T06:26:32+00:00"
   },
   {
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "date": "2026-12-15T12:40:00+00:00"
+   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "date": "2026-12-16T05:46:48+00:00"
   },
   {
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "date": "2026-12-15T12:35:00+00:00"
-  },
-  {
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "date": "2026-12-15T11:14:19+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "date": "2026-12-15T20:53:52+00:00"
   },
   {
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "date": "2026-12-15T20:00:03+00:00"
+  },
+  {
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "date": "2026-12-15T19:15:00+00:00"
+  },
+  {
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "date": "2026-12-15T11:00:00+00:00"
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "date": "2026-12-15T16:22:43+00:00"
   },
   {
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "date": "2026-12-15T09:54:27+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "date": "2026-12-15T16:18:25+00:00"
   },
   {
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "date": "2026-12-15T08:55:30+00:00"
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "date": "2026-12-15T16:10:25+00:00"
   },
   {
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -78,12 +84,6 @@
    "source": "Ars Technica",
    "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
    "date": "2026-12-11T21:21:37+00:00"
-  },
-  {
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-   "date": "2026-12-11T17:00:00+00:00"
   }
  ]
 }
