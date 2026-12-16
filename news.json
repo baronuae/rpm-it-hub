@@ -1,59 +1,59 @@
 {
- "updated": "2026-12-16T07:34:41+00:00",
+ "updated": "2026-12-16T18:32:29+00:00",
  "items": [
   {
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "date": "2026-12-16T07:19:18+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "date": "2026-12-16T18:15:05+00:00"
   },
   {
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "date": "2026-12-16T06:26:32+00:00"
+   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "date": "2026-12-16T17:00:55+00:00"
   },
   {
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "date": "2026-12-16T05:46:48+00:00"
+   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "date": "2026-12-16T16:56:17+00:00"
   },
   {
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "date": "2026-12-15T20:53:52+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "date": "2026-12-16T16:46:07+00:00"
   },
   {
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "date": "2026-12-15T20:00:03+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "date": "2026-12-16T15:28:51+00:00"
+  },
+  {
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "date": "2026-12-16T15:16:11+00:00"
+  },
+  {
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "date": "2026-12-16T15:00:10+00:00"
+  },
+  {
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "date": "2026-12-16T12:54:08+00:00"
   },
   {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "date": "2026-12-15T19:15:00+00:00"
-  },
-  {
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "date": "2026-12-15T16:22:43+00:00"
-  },
-  {
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "date": "2026-12-15T16:18:25+00:00"
-  },
-  {
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "date": "2026-12-15T16:10:25+00:00"
   },
   {
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
