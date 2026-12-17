@@ -1,11 +1,41 @@
 {
- "updated": "2026-12-16T18:32:29+00:00",
+ "updated": "2026-12-17T00:41:21+00:00",
  "items": [
   {
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "date": "2026-12-16T18:15:05+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "date": "2026-12-16T22:32:21+00:00"
+  },
+  {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "date": "2026-12-16T21:37:40+00:00"
+  },
+  {
+   "title": "Resy dining reservation service taken offline after security incident",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "date": "2026-12-16T20:46:03+00:00"
+  },
+  {
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "date": "2026-12-16T20:42:34+00:00"
+  },
+  {
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "date": "2026-12-16T19:26:51+00:00"
+  },
+  {
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "date": "2026-12-16T18:49:03+00:00"
   },
   {
    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
@@ -18,36 +48,6 @@
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
    "date": "2026-12-16T16:56:17+00:00"
-  },
-  {
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "date": "2026-12-16T16:46:07+00:00"
-  },
-  {
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "date": "2026-12-16T15:28:51+00:00"
-  },
-  {
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "date": "2026-12-16T15:16:11+00:00"
-  },
-  {
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "date": "2026-12-16T15:00:10+00:00"
-  },
-  {
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "date": "2026-12-16T12:54:08+00:00"
   },
   {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
