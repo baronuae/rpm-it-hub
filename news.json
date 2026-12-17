@@ -1,53 +1,77 @@
 {
- "updated": "2026-12-17T06:47:14+00:00",
+ "updated": "2026-12-17T13:54:01+00:00",
  "items": [
   {
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "date": "2026-12-17T05:16:22+00:00"
-  },
-  {
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "date": "2026-12-17T01:34:34+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "date": "2026-12-17T13:24:48+00:00"
   },
   {
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "date": "2026-12-16T22:32:21+00:00"
-  },
-  {
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "date": "2026-12-16T21:37:40+00:00"
-  },
-  {
-   "title": "Resy dining reservation service taken offline after security incident",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "date": "2026-12-16T20:46:03+00:00"
-  },
-  {
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "date": "2026-12-16T19:26:51+00:00"
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "date": "2026-12-17T12:57:41+00:00"
   },
   {
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "date": "2026-12-16T18:49:03+00:00"
+   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "date": "2026-12-17T12:40:00+00:00"
   },
   {
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "date": "2026-12-17T12:21:42+00:00"
+  },
+  {
+   "title": "Dubai to host free ‘Avengers: Doomsday’ drone show this weekend",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/news/dubai-to-host-free-avengers-doomsday-drone-show-this-weekend/",
+   "date": "2026-12-17T12:13:28+00:00"
+  },
+  {
+   "title": "European airports warn of Christmas delays and missed flights over border checks",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/aviation/european-airports-warn-of-christmas-delays-and-missed-flights-over-border-checks/",
+   "date": "2026-12-17T11:54:54+00:00"
+  },
+  {
+   "title": "UAE introduces fines of up to Dhs1m for fictitious companies under amended labour law",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/uae/uae-introduces-fines-of-up-to-dhs1m-for-fictitious-companies-under-amended-labour-law/",
+   "date": "2026-12-17T11:35:30+00:00"
+  },
+  {
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "date": "2026-12-16T17:00:55+00:00"
+   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "date": "2026-12-17T11:30:39+00:00"
+  },
+  {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "date": "2026-12-17T11:19:46+00:00"
+  },
+  {
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "date": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "title": "Dubai scraps 20km/h speed buffer: New speed limits announced",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-to-remove-speed-buffer-introduce-new-speed-limits-from-march-1-2027/",
+   "date": "2026-12-17T09:36:15+00:00"
+  },
+  {
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "date": "2026-12-17T08:47:35+00:00"
   },
   {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
@@ -60,30 +84,6 @@
    "source": "Ars Technica",
    "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
    "date": "2026-12-14T21:38:06+00:00"
-  },
-  {
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "date": "2026-12-14T18:45:07+00:00"
-  },
-  {
-   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-   "date": "2026-12-12T03:20:24+00:00"
-  },
-  {
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-   "date": "2026-12-11T21:40:18+00:00"
-  },
-  {
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "date": "2026-12-11T21:21:37+00:00"
   }
  ]
 }
