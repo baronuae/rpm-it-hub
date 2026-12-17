@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-17T00:41:21+00:00",
+ "updated": "2026-12-17T06:47:14+00:00",
  "items": [
+  {
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "date": "2026-12-17T05:16:22+00:00"
+  },
+  {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "date": "2026-12-17T01:34:34+00:00"
+  },
   {
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "source": "BleepingComputer",
@@ -20,12 +32,6 @@
    "date": "2026-12-16T20:46:03+00:00"
   },
   {
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "date": "2026-12-16T20:42:34+00:00"
-  },
-  {
    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
@@ -42,12 +48,6 @@
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
    "date": "2026-12-16T17:00:55+00:00"
-  },
-  {
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "date": "2026-12-16T16:56:17+00:00"
   },
   {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
