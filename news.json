@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T18:45:38+00:00",
+ "updated": "2026-12-17T22:37:30+00:00",
  "items": [
+  {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "date": "2026-12-17T20:19:23+00:00"
+  },
+  {
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "date": "2026-12-17T19:48:21+00:00"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "date": "2026-12-17T19:24:00+00:00"
+  },
+  {
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "date": "2026-12-17T18:55:47+00:00"
+  },
   {
    "title": "Germany sends Android device alerts to Keenadu malware victims",
    "source": "BleepingComputer",
@@ -14,18 +38,6 @@
    "date": "2026-12-17T16:38:25+00:00"
   },
   {
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "date": "2026-12-17T15:29:51+00:00"
-  },
-  {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "date": "2026-12-17T15:01:11+00:00"
-  },
-  {
    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -36,18 +48,6 @@
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
    "date": "2026-12-17T14:49:19+00:00"
-  },
-  {
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "date": "2026-12-17T14:24:20+00:00"
-  },
-  {
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "date": "2026-12-17T13:51:19+00:00"
   },
   {
    "title": "Dubai to host free ‘Avengers: Doomsday’ drone show this weekend",
