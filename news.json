@@ -1,29 +1,53 @@
 {
- "updated": "2026-12-17T13:54:01+00:00",
+ "updated": "2026-12-17T18:45:38+00:00",
  "items": [
   {
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "date": "2026-12-17T13:24:48+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "date": "2026-12-17T17:32:37+00:00"
   },
   {
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "date": "2026-12-17T12:57:41+00:00"
-  },
-  {
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "date": "2026-12-17T12:40:00+00:00"
-  },
-  {
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "date": "2026-12-17T12:21:42+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "date": "2026-12-17T16:38:25+00:00"
+  },
+  {
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "date": "2026-12-17T15:29:51+00:00"
+  },
+  {
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "date": "2026-12-17T15:01:11+00:00"
+  },
+  {
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "date": "2026-12-17T14:55:00+00:00"
+  },
+  {
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "date": "2026-12-17T14:49:19+00:00"
+  },
+  {
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "date": "2026-12-17T14:24:20+00:00"
+  },
+  {
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "date": "2026-12-17T13:51:19+00:00"
   },
   {
    "title": "Dubai to host free ‘Avengers: Doomsday’ drone show this weekend",
@@ -44,34 +68,10 @@
    "date": "2026-12-17T11:35:30+00:00"
   },
   {
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "date": "2026-12-17T11:30:39+00:00"
-  },
-  {
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "date": "2026-12-17T11:19:46+00:00"
-  },
-  {
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "date": "2026-12-17T10:00:00+00:00"
-  },
-  {
    "title": "Dubai scraps 20km/h speed buffer: New speed limits announced",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/dubai/dubai-to-remove-speed-buffer-introduce-new-speed-limits-from-march-1-2027/",
    "date": "2026-12-17T09:36:15+00:00"
-  },
-  {
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "date": "2026-12-17T08:47:35+00:00"
   },
   {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
