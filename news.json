@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T19:23:10+00:00",
+ "updated": "2026-12-18T22:56:47+00:00",
  "items": [
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "date": "2026-12-18T22:41:27+00:00"
+  },
+  {
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "date": "2026-12-18T21:11:31+00:00"
+  },
+  {
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "date": "2026-12-18T20:12:09+00:00"
+  },
+  {
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "date": "2026-12-18T19:54:51+00:00"
+  },
   {
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
    "source": "The Hacker News",
@@ -32,12 +56,6 @@
    "date": "2026-12-18T17:00:00+00:00"
   },
   {
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "date": "2026-12-18T15:00:10+00:00"
-  },
-  {
    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -50,18 +68,6 @@
    "date": "2026-12-18T11:37:38+00:00"
   },
   {
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "date": "2026-12-18T11:24:48+00:00"
-  },
-  {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "date": "2026-12-18T10:20:40+00:00"
-  },
-  {
    "title": "UAE’s GPSSA explains explains the three terms behind your pension",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/finance/uaes-gpssa-explains-explains-the-three-terms-behind-your-pension/",
@@ -72,12 +78,6 @@
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/tech/aldar-estates-to-deploy-330-robots-across-35-abu-dhabi-properties-in-regional-first/",
    "date": "2026-12-18T09:33:44+00:00"
-  },
-  {
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "date": "2026-12-18T09:16:32+00:00"
   },
   {
    "title": "Saudi Arabia postpones Future Minerals Forum until November 2027 amid regional hostilities",
