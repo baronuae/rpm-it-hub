@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-17T22:37:30+00:00",
+ "updated": "2026-12-18T01:52:10+00:00",
  "items": [
+  {
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "date": "2026-12-17T21:07:16+00:00"
+  },
   {
    "title": "Booking.com warns of third-party breach exposing ID verification data",
    "source": "BleepingComputer",
@@ -78,12 +84,6 @@
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "date": "2026-12-15T19:15:00+00:00"
-  },
-  {
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "date": "2026-12-14T21:38:06+00:00"
   }
  ]
 }
