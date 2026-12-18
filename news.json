@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-18T01:52:10+00:00",
+ "updated": "2026-12-18T07:32:17+00:00",
  "items": [
+  {
+   "title": "Gulf aviation maintenance boom faces growing workforce and supply chain pressures",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/interviews-2/gulf-aviation-maintenance-boom-faces-growing-workforce-and-supply-chain-pressures/",
+   "date": "2026-12-18T07:18:16+00:00"
+  },
+  {
+   "title": "Radisson Hotel Group prioritises people, operational excellence and commercial performance for 2027",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/interviews/radisson-identifies-saudi-arabia-uae-and-egypt-as-key-growth-markets-for-2027/",
+   "date": "2026-12-18T06:22:16+00:00"
+  },
+  {
+   "title": "UAE weather alert: Rain forecast until Monday, temperatures to drop to 10°C and winds to reach 60km/h",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/weather/uae-weather-alert-rain-forecast-until-monday-temperatures-to-drop-to-10c-and-winds-to-reach-60km-h/",
+   "date": "2026-12-18T06:19:49+00:00"
+  },
+  {
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "date": "2026-12-18T06:04:58+00:00"
+  },
+  {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "date": "2026-12-18T06:00:54+00:00"
+  },
+  {
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "date": "2026-12-18T05:21:43+00:00"
+  },
+  {
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "date": "2026-12-18T05:21:26+00:00"
+  },
   {
    "title": "How Project Hyenas found a missing reference in ksmbd",
    "source": "Microsoft Security",
@@ -14,22 +56,10 @@
    "date": "2026-12-17T20:19:23+00:00"
   },
   {
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "date": "2026-12-17T19:48:21+00:00"
-  },
-  {
    "title": "Redis suffers security breach exposing customer database backups",
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
    "date": "2026-12-17T19:24:00+00:00"
-  },
-  {
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "date": "2026-12-17T18:55:47+00:00"
   },
   {
    "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -44,40 +74,10 @@
    "date": "2026-12-17T16:38:25+00:00"
   },
   {
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "date": "2026-12-17T14:55:00+00:00"
-  },
-  {
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "date": "2026-12-17T14:49:19+00:00"
-  },
-  {
    "title": "Dubai to host free ‘Avengers: Doomsday’ drone show this weekend",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/news/dubai-to-host-free-avengers-doomsday-drone-show-this-weekend/",
    "date": "2026-12-17T12:13:28+00:00"
-  },
-  {
-   "title": "European airports warn of Christmas delays and missed flights over border checks",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/aviation/european-airports-warn-of-christmas-delays-and-missed-flights-over-border-checks/",
-   "date": "2026-12-17T11:54:54+00:00"
-  },
-  {
-   "title": "UAE introduces fines of up to Dhs1m for fictitious companies under amended labour law",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/uae/uae-introduces-fines-of-up-to-dhs1m-for-fictitious-companies-under-amended-labour-law/",
-   "date": "2026-12-17T11:35:30+00:00"
-  },
-  {
-   "title": "Dubai scraps 20km/h speed buffer: New speed limits announced",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-to-remove-speed-buffer-introduce-new-speed-limits-from-march-1-2027/",
-   "date": "2026-12-17T09:36:15+00:00"
   },
   {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
