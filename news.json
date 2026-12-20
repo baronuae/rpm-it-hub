@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-20T14:58:42+00:00",
+ "updated": "2026-12-20T19:05:42+00:00",
  "items": [
+  {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "date": "2026-12-20T15:26:44+00:00"
+  },
   {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "source": "BleepingComputer",
@@ -42,12 +48,6 @@
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
    "date": "2026-12-18T22:41:27+00:00"
-  },
-  {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "date": "2026-12-18T21:11:31+00:00"
   },
   {
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
