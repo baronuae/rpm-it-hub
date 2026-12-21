@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-21T01:43:09+00:00",
+ "updated": "2026-12-21T08:07:06+00:00",
  "items": [
+  {
+   "title": "Sharjah: 12 killed, 31 injured in truck-bus collision on Emirates Road; traffic restored",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/sharjah/sharjah-12-killed-31-injured-in-truck-bus-collision-on-emirates-road-traffic-restored/",
+   "date": "2026-12-21T07:49:12+00:00"
+  },
+  {
+   "title": "Dubai Islamic Bank shareholders approve acquisition of Emirates Islamic, regulatory approvals pending",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/finance/dubai-islamic-bank-shareholders-approve-acquisition-of-emirates-islamic-regulatory-approvals-pending/",
+   "date": "2026-12-21T07:37:12+00:00"
+  },
+  {
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "date": "2026-12-21T07:27:23+00:00"
+  },
+  {
+   "title": "Oman sets new rules for foreign property buyers, with residency benefits on offer",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/oman/oman-sets-new-rules-for-foreign-property-buyers-with-residency-benefits-on-offer/",
+   "date": "2026-12-21T07:15:45+00:00"
+  },
+  {
+   "title": "Dubai introduces Dhs500 photography permit for weddings and social events; fines of up to Dhs40,000",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-introduces-dhs500-photography-permit-for-weddings-and-social-events-fines-of-up-to-dhs40000/",
+   "date": "2026-12-21T07:07:49+00:00"
+  },
+  {
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "date": "2026-12-21T03:53:54+00:00"
+  },
   {
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
    "source": "BleepingComputer",
@@ -44,46 +80,10 @@
    "date": "2026-12-18T22:55:08+00:00"
   },
   {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "date": "2026-12-18T22:41:27+00:00"
-  },
-  {
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "date": "2026-12-18T17:45:31+00:00"
-  },
-  {
    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
    "source": "Ars Technica",
    "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
    "date": "2026-12-18T17:23:52+00:00"
-  },
-  {
-   "title": "Accelerating the transition to stronger cryptography",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "date": "2026-12-18T17:00:00+00:00"
-  },
-  {
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "date": "2026-12-18T17:00:00+00:00"
-  },
-  {
-   "title": "UAE’s GPSSA explains explains the three terms behind your pension",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/finance/uaes-gpssa-explains-explains-the-three-terms-behind-your-pension/",
-   "date": "2026-12-18T09:40:43+00:00"
-  },
-  {
-   "title": "Aldar Estates to deploy 330 robots across 35 Abu Dhabi properties in regional first",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/tech/aldar-estates-to-deploy-330-robots-across-35-abu-dhabi-properties-in-regional-first/",
-   "date": "2026-12-18T09:33:44+00:00"
   }
  ]
 }
