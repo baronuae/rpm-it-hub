@@ -1,77 +1,77 @@
 {
- "updated": "2026-12-21T08:07:06+00:00",
+ "updated": "2026-12-21T18:01:54+00:00",
  "items": [
   {
-   "title": "Sharjah: 12 killed, 31 injured in truck-bus collision on Emirates Road; traffic restored",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/sharjah/sharjah-12-killed-31-injured-in-truck-bus-collision-on-emirates-road-traffic-restored/",
-   "date": "2026-12-21T07:49:12+00:00"
-  },
-  {
-   "title": "Dubai Islamic Bank shareholders approve acquisition of Emirates Islamic, regulatory approvals pending",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/finance/dubai-islamic-bank-shareholders-approve-acquisition-of-emirates-islamic-regulatory-approvals-pending/",
-   "date": "2026-12-21T07:37:12+00:00"
-  },
-  {
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "date": "2026-12-21T07:27:23+00:00"
-  },
-  {
-   "title": "Oman sets new rules for foreign property buyers, with residency benefits on offer",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/oman/oman-sets-new-rules-for-foreign-property-buyers-with-residency-benefits-on-offer/",
-   "date": "2026-12-21T07:15:45+00:00"
-  },
-  {
-   "title": "Dubai introduces Dhs500 photography permit for weddings and social events; fines of up to Dhs40,000",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-introduces-dhs500-photography-permit-for-weddings-and-social-events-fines-of-up-to-dhs40000/",
-   "date": "2026-12-21T07:07:49+00:00"
-  },
-  {
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "date": "2026-12-21T03:53:54+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "date": "2026-12-21T16:01:21+00:00"
   },
   {
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "title": "Coinbase data breach exposes customer KYC verification information",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "date": "2026-12-20T15:26:44+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "date": "2026-12-21T15:26:55+00:00"
   },
   {
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "date": "2026-12-21T15:10:41+00:00"
+  },
+  {
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "date": "2026-12-19T15:26:32+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "date": "2026-12-21T15:01:11+00:00"
   },
   {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "title": "UAE introduces major corporate reforms to boost business flexibility and attract investment",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/uae/uae-introduces-major-corporate-reforms-to-boost-business-flexibility-and-attract-investment/",
+   "date": "2026-12-21T13:24:29+00:00"
+  },
+  {
+   "title": "Nestlé data breach exposed information of 1 million accounts",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "date": "2026-12-19T15:17:34+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "date": "2026-12-21T12:56:24+00:00"
   },
   {
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "date": "2026-12-19T07:23:54+00:00"
+   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "date": "2026-12-21T12:29:54+00:00"
   },
   {
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "date": "2026-12-19T06:57:04+00:00"
+   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "date": "2026-12-21T12:21:36+00:00"
   },
   {
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "title": "Sharjah issues new law on lost property, requires finders to report items within 48 hours",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/sharjah/sharjah-issues-new-law-on-lost-property-requires-finders-to-report-items-within-48-hours/",
+   "date": "2026-12-21T12:05:29+00:00"
+  },
+  {
+   "title": "OpenAI halts experiment after AI agents organise their own ‘wedding’",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/tech/openai-halts-experiment-after-ai-agents-organise-their-own-wedding/",
+   "date": "2026-12-21T11:39:19+00:00"
+  },
+  {
+   "title": "Egyptian music icon Mohamed Mounir dies, Ministry of Culture confirms",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/news/egyptian-music-icon-mohamed-mounir-dies-ministry-of-culture-confirms/",
+   "date": "2026-12-21T11:32:09+00:00"
+  },
+  {
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "date": "2026-12-19T06:49:06+00:00"
+   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "date": "2026-12-21T11:30:25+00:00"
   },
   {
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
