@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-21T18:01:54+00:00",
+ "updated": "2026-12-22T00:54:26+00:00",
  "items": [
+  {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "date": "2026-12-21T23:00:16+00:00"
+  },
+  {
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "date": "2026-12-21T21:02:55+00:00"
+  },
+  {
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "date": "2026-12-21T19:02:59+00:00"
+  },
+  {
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "date": "2026-12-21T18:53:31+00:00"
+  },
+  {
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "date": "2026-12-21T18:33:29+00:00"
+  },
+  {
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "date": "2026-12-21T18:09:44+00:00"
+  },
+  {
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "date": "2026-12-21T17:56:57+00:00"
+  },
+  {
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "date": "2026-12-21T16:48:41+00:00"
+  },
   {
    "title": "LastPass warns of new phishing attacks targeting master passwords",
    "source": "BleepingComputer",
@@ -8,46 +56,10 @@
    "date": "2026-12-21T16:01:21+00:00"
   },
   {
-   "title": "Coinbase data breach exposes customer KYC verification information",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-   "date": "2026-12-21T15:26:55+00:00"
-  },
-  {
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "date": "2026-12-21T15:10:41+00:00"
-  },
-  {
-   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "date": "2026-12-21T15:01:11+00:00"
-  },
-  {
    "title": "UAE introduces major corporate reforms to boost business flexibility and attract investment",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/uae/uae-introduces-major-corporate-reforms-to-boost-business-flexibility-and-attract-investment/",
    "date": "2026-12-21T13:24:29+00:00"
-  },
-  {
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "date": "2026-12-21T12:56:24+00:00"
-  },
-  {
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "date": "2026-12-21T12:29:54+00:00"
-  },
-  {
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "date": "2026-12-21T12:21:36+00:00"
   },
   {
    "title": "Sharjah issues new law on lost property, requires finders to report items within 48 hours",
@@ -68,22 +80,10 @@
    "date": "2026-12-21T11:32:09+00:00"
   },
   {
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "date": "2026-12-21T11:30:25+00:00"
-  },
-  {
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
    "source": "Ars Technica",
    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
    "date": "2026-12-18T22:55:08+00:00"
-  },
-  {
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "date": "2026-12-18T17:23:52+00:00"
   }
  ]
 }
