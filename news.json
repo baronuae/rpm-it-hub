@@ -1,41 +1,77 @@
 {
- "updated": "2026-12-22T07:11:58+00:00",
+ "updated": "2026-12-22T15:10:27+00:00",
  "items": [
   {
-   "title": "DIFC enacts updated data protection regulations to strengthen AI governance",
+   "title": "UAE legal reform: New rules allow eligible prisoners to apply for release through financial payments",
    "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/artificial-intelligence/difc-enacts-updated-data-protection-regulations-to-strengthen-ai-governance/",
-   "date": "2026-12-22T06:50:41+00:00"
+   "link": "https://gulfbusiness.com/en/2026/dubai/uae-legal-reform-new-rules-allow-eligible-prisoners-to-apply-for-release-through-financial-payments/",
+   "date": "2026-12-22T13:28:16+00:00"
   },
   {
-   "title": "A bigger cheque, a global degree and a job ahead? UAE reinvents scholarship system for Emirati students",
+   "title": "EFG Finance rebrands SME financing business as Esbaq",
    "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/education-brand-view/a-bigger-cheque-a-global-degree-and-a-job-ahead-uae-reinvents-scholarship-system-for-emirati-students/",
-   "date": "2026-12-22T06:17:31+00:00"
+   "link": "https://gulfbusiness.com/en/2026/news/efg-finance-rebrands-sme-financing-business-as-esbaq/",
+   "date": "2026-12-22T12:43:26+00:00"
   },
   {
-   "title": "Expo City Dubai and VFS Global join forces: What this means for the future of government services",
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "date": "2026-12-22T12:17:34+00:00"
+  },
+  {
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "date": "2026-12-22T12:01:04+00:00"
+  },
+  {
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "date": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "date": "2026-12-22T11:11:31+00:00"
+  },
+  {
+   "title": "From market expansion to localisation: Inside Cinfa’s Middle East growth strategy",
    "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/utilities/expo-city-dubai-and-vfs-global-join-forces-what-this-means-for-the-future-of-government-services/",
-   "date": "2026-12-22T05:37:01+00:00"
+   "link": "https://gulfbusiness.com/en/2026/brand-view/from-market-expansion-to-localisation-inside-cinfas-middle-east-growth-strategy/",
+   "date": "2026-12-22T10:41:43+00:00"
   },
   {
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "date": "2026-12-22T02:39:40+00:00"
+   "title": "US approves possible $12bn defence and satellite package for Saudi Arabia",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/news/us-approves-possible-12bn-defence-and-satellite-package-for-saudi-arabia/",
+   "date": "2026-12-22T10:18:38+00:00"
   },
   {
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "date": "2026-12-22T02:28:11+00:00"
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "date": "2026-12-22T10:05:05+00:00"
   },
   {
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "date": "2026-12-22T09:01:11+00:00"
+  },
+  {
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "date": "2026-12-22T02:26:28+00:00"
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "date": "2026-12-22T08:51:20+00:00"
+  },
+  {
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "date": "2026-12-22T07:33:08+00:00"
   },
   {
    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
@@ -44,46 +80,10 @@
    "date": "2026-12-22T02:00:00+00:00"
   },
   {
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "date": "2026-12-21T23:00:16+00:00"
-  },
-  {
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "date": "2026-12-21T21:02:55+00:00"
-  },
-  {
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "date": "2026-12-21T19:02:59+00:00"
-  },
-  {
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "date": "2026-12-21T18:53:31+00:00"
-  },
-  {
    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
    "date": "2026-12-21T16:48:41+00:00"
-  },
-  {
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "date": "2026-12-21T16:01:21+00:00"
-  },
-  {
-   "title": "UAE introduces major corporate reforms to boost business flexibility and attract investment",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/uae/uae-introduces-major-corporate-reforms-to-boost-business-flexibility-and-attract-investment/",
-   "date": "2026-12-21T13:24:29+00:00"
   }
  ]
 }
