@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23T00:56:04+00:00",
+ "updated": "2026-12-23T06:48:52+00:00",
  "items": [
+  {
+   "title": "Clint Eastwood, Oscar-winning filmmaker and Hollywood star, dies aged 96",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/news/clint-eastwood-oscar-winning-filmmaker-and-hollywood-star-dies-aged-96/",
+   "date": "2026-12-23T06:44:38+00:00"
+  },
+  {
+   "title": "EFG Hermes completes $178m Misr Life Insurance IPO on Egyptian Exchange",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/news/efg-hermes-completes-178m-misr-life-insurance-ipo-on-egyptian-exchange/",
+   "date": "2026-12-23T06:35:32+00:00"
+  },
+  {
+   "title": "Dubai New Year 2027: Metro timings, road closures and parking arrangements announced",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-new-year-2027-metro-timings-road-closures-and-parking-arrangements-announced/",
+   "date": "2026-12-23T06:00:01+00:00"
+  },
+  {
+   "title": "Apple releases urgent security updates for iPhones, iPads and Macs",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/tech/apple-releases-urgent-security-updates-for-iphones-ipads-and-macs/",
+   "date": "2026-12-23T05:09:33+00:00"
+  },
+  {
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "date": "2026-12-23T03:35:12+00:00"
+  },
+  {
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "date": "2026-12-23T02:43:08+00:00"
+  },
   {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
    "source": "BleepingComputer",
@@ -44,46 +80,10 @@
    "date": "2026-12-22T14:53:38+00:00"
   },
   {
-   "title": "UAE legal reform: New rules allow eligible prisoners to apply for release through financial payments",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/dubai/uae-legal-reform-new-rules-allow-eligible-prisoners-to-apply-for-release-through-financial-payments/",
-   "date": "2026-12-22T13:28:16+00:00"
-  },
-  {
-   "title": "EFG Finance rebrands SME financing business as Esbaq",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/news/efg-finance-rebrands-sme-financing-business-as-esbaq/",
-   "date": "2026-12-22T12:43:26+00:00"
-  },
-  {
    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
    "date": "2026-12-22T12:01:04+00:00"
-  },
-  {
-   "title": "From market expansion to localisation: Inside Cinfa’s Middle East growth strategy",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/brand-view/from-market-expansion-to-localisation-inside-cinfas-middle-east-growth-strategy/",
-   "date": "2026-12-22T10:41:43+00:00"
-  },
-  {
-   "title": "US approves possible $12bn defence and satellite package for Saudi Arabia",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/news/us-approves-possible-12bn-defence-and-satellite-package-for-saudi-arabia/",
-   "date": "2026-12-22T10:18:38+00:00"
-  },
-  {
-   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-   "date": "2026-12-22T02:00:00+00:00"
-  },
-  {
-   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-   "date": "2026-12-21T16:48:41+00:00"
   }
  ]
 }
