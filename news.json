@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-24T00:34:49+00:00",
+ "updated": "2026-12-24T06:55:15+00:00",
  "items": [
+  {
+   "title": "Huawei puts data at the centre of its enterprise AI push with 3+1 platform",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/brand-view/huawei-puts-data-at-the-centre-of-its-enterprise-ai-push-with-31-platform/",
+   "date": "2026-12-24T06:53:26+00:00"
+  },
+  {
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "date": "2026-12-24T05:48:28+00:00"
+  },
+  {
+   "title": "Driving in the UAE? New speed restrictions coming to two roads this December",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/transport/driving-in-the-uae-new-speed-restrictions-coming-to-two-major-roads-this-december/",
+   "date": "2026-12-24T05:14:22+00:00"
+  },
   {
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
    "source": "Microsoft Security",
@@ -50,12 +68,6 @@
    "date": "2026-12-23T16:09:00+00:00"
   },
   {
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "date": "2026-12-23T15:43:25+00:00"
-  },
-  {
    "title": "Need cash fast? etisalat money rolls out instant microloans starting at just Dhs100 in UAE",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/finance/need-cash-fast-etisalat-money-rolls-out-instant-microloans-starting-at-just-dhs100-in-uae/",
@@ -66,18 +78,6 @@
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/events/calvin-harris-michael-mcintyre-yuja-wang-and-more-dubais-january-2027-events-calendar-revealed/",
    "date": "2026-12-23T12:05:27+00:00"
-  },
-  {
-   "title": "Huawei unveils premium foldable smartphone with dual wide screens and upgraded cameras",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/brand-view/huawei-unveils-premium-foldable-smartphone-with-dual-wide-screens-and-upgraded-cameras/",
-   "date": "2026-12-23T11:32:16+00:00"
-  },
-  {
-   "title": "Dubai Shopping Festival: 12-hour sale set for December, discounts of up to 75% announced",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/retail/dubai-shopping-festival-12-hour-sale-set-for-december-discounts-of-up-to-75-announced/",
-   "date": "2026-12-23T10:49:32+00:00"
   },
   {
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
