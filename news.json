@@ -1,83 +1,83 @@
 {
- "updated": "2026-12-24T06:55:15+00:00",
+ "updated": "2026-12-24T14:32:23+00:00",
  "items": [
   {
-   "title": "Huawei puts data at the centre of its enterprise AI push with 3+1 platform",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/brand-view/huawei-puts-data-at-the-centre-of-its-enterprise-ai-push-with-31-platform/",
-   "date": "2026-12-24T06:53:26+00:00"
-  },
-  {
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "date": "2026-12-24T05:48:28+00:00"
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "date": "2026-12-24T14:09:37+00:00"
   },
   {
-   "title": "Driving in the UAE? New speed restrictions coming to two roads this December",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "date": "2026-12-24T14:06:20+00:00"
+  },
+  {
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "date": "2026-12-24T14:00:43+00:00"
+  },
+  {
+   "title": "AI threats, quantum risks: du and Huawei team up to bolster UAE’s cyber defences",
    "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/transport/driving-in-the-uae-new-speed-restrictions-coming-to-two-major-roads-this-december/",
-   "date": "2026-12-24T05:14:22+00:00"
+   "link": "https://gulfbusiness.com/en/2026/brand-view/ai-threats-quantum-risks-du-and-huawei-team-up-to-bolster-uaes-cyber-defences/",
+   "date": "2026-12-24T13:57:25+00:00"
+  },
+  {
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "date": "2026-12-24T13:02:50+00:00"
+  },
+  {
+   "title": "India’s PM Modi meets flydubai’s Smit Machchhar, calls him a ‘HERO’ in special tribute",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/news/indias-pm-modi-meets-flydubais-smit-machchhar-calls-him-a-hero-in-special-tribute/",
+   "date": "2026-12-24T12:21:07+00:00"
+  },
+  {
+   "title": "UAE tightens social media coverage rules: New permits, privacy safeguards and AI restrictions announced",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/uae/uae-tightens-social-media-coverage-rules-new-permits-privacy-safeguards-and-ai-restrictions-announced/",
+   "date": "2026-12-24T11:04:51+00:00"
+  },
+  {
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "date": "2026-12-24T10:50:25+00:00"
+  },
+  {
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "date": "2026-12-24T09:49:51+00:00"
+  },
+  {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "date": "2026-12-24T09:24:19+00:00"
+  },
+  {
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "date": "2026-12-24T09:24:16+00:00"
+  },
+  {
+   "title": "Emirates NBD moves to take majority stake in Dubai Islamic Bank",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/finance/emirates-nbd-moves-to-take-majority-stake-in-dubai-islamic-bank/",
+   "date": "2026-12-24T07:54:18+00:00"
   },
   {
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
    "date": "2026-12-23T22:22:29+00:00"
-  },
-  {
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "date": "2026-12-23T20:56:29+00:00"
-  },
-  {
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "date": "2026-12-23T20:19:22+00:00"
-  },
-  {
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "date": "2026-12-23T19:36:16+00:00"
-  },
-  {
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "date": "2026-12-23T18:33:14+00:00"
-  },
-  {
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "date": "2026-12-23T17:40:49+00:00"
-  },
-  {
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "date": "2026-12-23T16:50:51+00:00"
-  },
-  {
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "date": "2026-12-23T16:09:00+00:00"
-  },
-  {
-   "title": "Need cash fast? etisalat money rolls out instant microloans starting at just Dhs100 in UAE",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/finance/need-cash-fast-etisalat-money-rolls-out-instant-microloans-starting-at-just-dhs100-in-uae/",
-   "date": "2026-12-23T12:54:55+00:00"
-  },
-  {
-   "title": "Calvin Harris, Michael McIntyre, Yuja Wang and more: Dubai’s January 2027 events calendar revealed",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/events/calvin-harris-michael-mcintyre-yuja-wang-and-more-dubais-january-2027-events-calendar-revealed/",
-   "date": "2026-12-23T12:05:27+00:00"
   },
   {
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
