@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-23T20:20:21+00:00",
+ "updated": "2026-12-24T00:34:49+00:00",
  "items": [
+  {
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "date": "2026-12-23T22:22:29+00:00"
+  },
+  {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "date": "2026-12-23T20:56:29+00:00"
+  },
   {
    "title": "Australian agencies pause online services over holidays to thwart hackers",
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
    "date": "2026-12-23T20:19:22+00:00"
+  },
+  {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "date": "2026-12-23T19:36:16+00:00"
   },
   {
    "title": "W3C resets all account passwords after hackers breach its systems",
@@ -38,18 +56,6 @@
    "date": "2026-12-23T15:43:25+00:00"
   },
   {
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "date": "2026-12-23T15:29:06+00:00"
-  },
-  {
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "date": "2026-12-23T15:00:10+00:00"
-  },
-  {
    "title": "Need cash fast? etisalat money rolls out instant microloans starting at just Dhs100 in UAE",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/finance/need-cash-fast-etisalat-money-rolls-out-instant-microloans-starting-at-just-dhs100-in-uae/",
@@ -78,12 +84,6 @@
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
    "date": "2026-12-23T03:35:12+00:00"
-  },
-  {
-   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-   "date": "2026-12-23T02:43:08+00:00"
   }
  ]
 }
