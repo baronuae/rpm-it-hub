@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T00:28:17+00:00",
+ "updated": "2026-12-25T06:44:34+00:00",
  "items": [
+  {
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "date": "2026-12-25T06:09:38+00:00"
+  },
+  {
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "date": "2026-12-25T05:46:28+00:00"
+  },
   {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "source": "BleepingComputer",
@@ -18,12 +30,6 @@
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
    "date": "2026-12-24T14:09:37+00:00"
-  },
-  {
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "date": "2026-12-24T14:06:20+00:00"
   },
   {
    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -60,12 +66,6 @@
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
    "date": "2026-12-24T10:50:25+00:00"
-  },
-  {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "date": "2026-12-24T09:24:19+00:00"
   },
   {
    "title": "Emirates NBD moves to take majority stake in Dubai Islamic Bank",
