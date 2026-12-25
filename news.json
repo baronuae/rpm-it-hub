@@ -1,29 +1,41 @@
 {
- "updated": "2026-12-25T14:25:49+00:00",
+ "updated": "2026-12-25T19:59:10+00:00",
  "items": [
+  {
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "date": "2026-12-25T18:28:52+00:00"
+  },
+  {
+   "title": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/travel/uae-saudi-travel-alert-etihad-cancels-riyadh-and-dammam-flights-as-indigo-extends-suspension/",
+   "date": "2026-12-25T17:45:50+00:00"
+  },
+  {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "date": "2026-12-25T17:19:21+00:00"
+  },
+  {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "date": "2026-12-25T15:53:47+00:00"
+  },
+  {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "date": "2026-12-25T15:21:32+00:00"
+  },
   {
    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
    "source": "The Hacker News",
    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
    "date": "2026-12-25T10:01:01+00:00"
-  },
-  {
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "date": "2026-12-25T09:15:38+00:00"
-  },
-  {
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "date": "2026-12-25T06:53:34+00:00"
-  },
-  {
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "date": "2026-12-25T06:09:38+00:00"
   },
   {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -60,18 +72,6 @@
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/uae/uae-tightens-social-media-coverage-rules-new-permits-privacy-safeguards-and-ai-restrictions-announced/",
    "date": "2026-12-24T11:04:51+00:00"
-  },
-  {
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "date": "2026-12-24T10:50:25+00:00"
-  },
-  {
-   "title": "Emirates NBD moves to take majority stake in Dubai Islamic Bank",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/finance/emirates-nbd-moves-to-take-majority-stake-in-dubai-islamic-bank/",
-   "date": "2026-12-24T07:54:18+00:00"
   },
   {
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
