@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-25T19:59:10+00:00",
+ "updated": "2026-12-25T23:43:52+00:00",
  "items": [
+  {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "date": "2026-12-25T22:10:54+00:00"
+  },
   {
    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
    "source": "The Hacker News",
@@ -30,12 +36,6 @@
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
    "date": "2026-12-25T15:21:32+00:00"
-  },
-  {
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "date": "2026-12-25T10:01:01+00:00"
   },
   {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
