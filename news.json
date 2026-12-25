@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-24T20:23:35+00:00",
+ "updated": "2026-12-25T00:28:17+00:00",
  "items": [
+  {
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "date": "2026-12-24T20:35:45+00:00"
+  },
   {
    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "source": "The Hacker News",
@@ -54,12 +60,6 @@
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
    "date": "2026-12-24T10:50:25+00:00"
-  },
-  {
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "date": "2026-12-24T09:49:51+00:00"
   },
   {
    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
