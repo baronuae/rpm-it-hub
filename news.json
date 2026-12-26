@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T03:53:05+00:00",
+ "updated": "2026-12-26T10:44:40+00:00",
  "items": [
+  {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "date": "2026-12-26T08:47:44+00:00"
+  },
+  {
+   "title": "UAE petrol prices for January 2027: Could fuel costs fall again?",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/energy/uae-petrol-prices-january-2027-preview/",
+   "date": "2026-12-26T08:24:40+00:00"
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "date": "2026-12-26T06:46:11+00:00"
+  },
+  {
+   "title": "Dubai’s new rental laws: What landlords and tenants need to know",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-new-rental-laws-eviction-notice-landlords-tenant/",
+   "date": "2026-12-26T05:30:53+00:00"
+  },
   {
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
    "source": "The Hacker News",
@@ -18,18 +42,6 @@
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/travel/uae-saudi-travel-alert-etihad-cancels-riyadh-and-dammam-flights-as-indigo-extends-suspension/",
    "date": "2026-12-25T17:45:50+00:00"
-  },
-  {
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "date": "2026-12-25T17:19:21+00:00"
-  },
-  {
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "date": "2026-12-25T15:53:47+00:00"
   },
   {
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -60,18 +72,6 @@
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
    "date": "2026-12-24T13:02:50+00:00"
-  },
-  {
-   "title": "India’s PM Modi meets flydubai’s Smit Machchhar, calls him a ‘HERO’ in special tribute",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/news/indias-pm-modi-meets-flydubais-smit-machchhar-calls-him-a-hero-in-special-tribute/",
-   "date": "2026-12-24T12:21:07+00:00"
-  },
-  {
-   "title": "UAE tightens social media coverage rules: New permits, privacy safeguards and AI restrictions announced",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/uae/uae-tightens-social-media-coverage-rules-new-permits-privacy-safeguards-and-ai-restrictions-announced/",
-   "date": "2026-12-24T11:04:51+00:00"
   },
   {
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
