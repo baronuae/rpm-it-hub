@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T10:44:40+00:00",
+ "updated": "2026-12-26T16:43:58+00:00",
  "items": [
+  {
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "date": "2026-12-26T15:32:34+00:00"
+  },
+  {
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "date": "2026-12-26T14:31:40+00:00"
+  },
   {
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
    "source": "The Hacker News",
@@ -56,22 +68,10 @@
    "date": "2026-12-24T20:35:45+00:00"
   },
   {
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "date": "2026-12-24T14:00:43+00:00"
-  },
-  {
    "title": "AI threats, quantum risks: du and Huawei team up to bolster UAE’s cyber defences",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/brand-view/ai-threats-quantum-risks-du-and-huawei-team-up-to-bolster-uaes-cyber-defences/",
    "date": "2026-12-24T13:57:25+00:00"
-  },
-  {
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "date": "2026-12-24T13:02:50+00:00"
   },
   {
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
