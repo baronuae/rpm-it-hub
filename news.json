@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-28T10:38:23+00:00",
+ "updated": "2026-12-29T03:49:32+00:00",
  "items": [
+  {
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "date": "2026-12-29T03:01:25+00:00"
+  },
+  {
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "date": "2026-12-28T22:51:08+00:00"
+  },
+  {
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "date": "2026-12-28T21:37:41+00:00"
+  },
+  {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "date": "2026-12-28T19:59:35+00:00"
+  },
+  {
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "date": "2026-12-28T17:00:39+00:00"
+  },
+  {
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "date": "2026-12-28T16:27:40+00:00"
+  },
+  {
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "date": "2026-12-28T16:09:24+00:00"
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "date": "2026-12-28T15:45:22+00:00"
+  },
+  {
+   "title": "2026 was the year that AI changed security forever",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "date": "2026-12-28T13:00:38+00:00"
+  },
+  {
+   "title": "Space42’s Jassem Nasser on taking satellite connectivity to the mass market",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/telecoms/space42s-jassem-nasser-on-taking-satellite-connectivity-to-the-mass-market/",
+   "date": "2026-12-28T12:07:04+00:00"
+  },
+  {
+   "title": "UAE schools: Ministry reveals first-semester results dates for 2026-2027",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/education/uae-schools-ministry-reveals-first-semester-results-dates-for-2026-2027/",
+   "date": "2026-12-28T11:52:07+00:00"
+  },
+  {
+   "title": "Why hospitality still attracts investors: Radisson Hotel Group’s global chief development officer Elie Younes on resorts, conversions and returns",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/brand-view/why-hospitality-still-attracts-investors/",
+   "date": "2026-12-28T11:41:10+00:00"
+  },
   {
    "title": "Davos 2027: 256 Network to bring together 150 global business leaders and investors",
    "source": "Gulf Business",
@@ -8,82 +80,10 @@
    "date": "2026-12-28T10:17:37+00:00"
   },
   {
-   "title": "Viral Dubai chocolate brand FIX opens first store in this community",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/retail/viral-dubai-chocolate-brand-fix-opens-first-store-in-this-community/",
-   "date": "2026-12-28T09:11:13+00:00"
-  },
-  {
-   "title": "New chapter for UAE aviation: IACT signs first AeroVal agreement with Hayways",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/aviation/new-chapter-for-uae-aviation-iact-signs-first-aeroval-agreement-with-hayways/",
-   "date": "2026-12-28T08:42:34+00:00"
-  },
-  {
-   "title": "Dubai New Year’s Eve 2027: 10 celebration deals from Dhs350 to Dhs8,500",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-new-years-eve-2027-10-celebration-deals-from-dhs350-to-dhs8500/",
-   "date": "2026-12-28T07:53:55+00:00"
-  },
-  {
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "date": "2026-12-28T05:46:55+00:00"
-  },
-  {
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "date": "2026-12-28T04:34:56+00:00"
-  },
-  {
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-   "date": "2026-12-28T04:16:20+00:00"
-  },
-  {
-   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-   "date": "2026-12-28T03:49:24+00:00"
-  },
-  {
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "date": "2026-12-27T16:40:59+00:00"
-  },
-  {
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "date": "2026-12-27T15:37:46+00:00"
-  },
-  {
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "date": "2026-12-26T16:49:38+00:00"
-  },
-  {
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "date": "2026-12-26T15:32:34+00:00"
-  },
-  {
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
    "date": "2026-12-23T22:22:29+00:00"
-  },
-  {
-   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-   "date": "2026-12-23T03:35:12+00:00"
   }
  ]
 }
