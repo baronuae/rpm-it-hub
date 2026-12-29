@@ -1,77 +1,77 @@
 {
- "updated": "2026-12-29T11:51:53+00:00",
+ "updated": "2026-12-29T19:25:05+00:00",
  "items": [
   {
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "date": "2026-12-29T10:56:50+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "date": "2026-12-29T19:17:32+00:00"
   },
   {
-   "title": "Renting in Abu Dhabi? New rent increase rules take effect January 1",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/abu-dhabi/renting-in-abu-dhabi-new-rent-increase-rules-take-effect-january-1/",
-   "date": "2026-12-29T10:47:01+00:00"
-  },
-  {
-   "title": "Indian seafarer killed in Strait of Hormuz drone attack",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/news/indian-seafarer-killed-in-strait-of-hormuz-drone-attack/",
-   "date": "2026-12-29T10:30:07+00:00"
-  },
-  {
-   "title": "Dubai imposes three-day drone ban during New Year festivities",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-imposes-three-day-drone-ban-during-new-year-festivities/",
-   "date": "2026-12-29T09:33:22+00:00"
-  },
-  {
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "date": "2026-12-29T09:16:32+00:00"
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "date": "2026-12-29T16:32:43+00:00"
   },
   {
-   "title": "Ras Al Khaimah expands smart bus network, bringing live arrival updates to every stop",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "date": "2026-12-29T16:11:48+00:00"
+  },
+  {
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "date": "2026-12-29T16:11:45+00:00"
+  },
+  {
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "date": "2026-12-29T16:07:53+00:00"
+  },
+  {
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "date": "2026-12-29T15:00:16+00:00"
+  },
+  {
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "date": "2026-12-29T14:43:10+00:00"
+  },
+  {
+   "title": "Dubai New Year 2027: RTA announces free parking, extended Metro and Tram timings",
    "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/ras-al-khaimah/ras-al-khaimah-expands-smart-bus-network-bringing-live-arrival-updates-to-every-stop/",
-   "date": "2026-12-29T08:58:11+00:00"
+   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-new-year-2027-rta-announces-free-parking-extended-metro-and-tram-timings/",
+   "date": "2026-12-29T13:36:53+00:00"
   },
   {
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "date": "2026-12-29T08:14:58+00:00"
+   "title": "Why the Gulf is becoming a global wealth magnet",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/insights/why-the-gulf-is-becoming-a-global-wealth-magnet/",
+   "date": "2026-12-29T13:09:06+00:00"
   },
   {
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "date": "2026-12-29T07:50:25+00:00"
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "date": "2026-12-29T12:46:39+00:00"
   },
   {
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "date": "2026-12-29T04:18:04+00:00"
+   "title": "Power Letter: Karim Awad",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/news/karim-awad/",
+   "date": "2026-12-29T12:24:52+00:00"
   },
   {
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-   "date": "2026-12-29T04:07:44+00:00"
-  },
-  {
-   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "date": "2026-12-29T03:48:40+00:00"
-  },
-  {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "date": "2026-12-28T22:51:08+00:00"
+   "title": "UAE weather: Super El Niño puts flood readiness in focus for 2027",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/uae/uae-weather-super-el-nino-2027-flood-readiness/",
+   "date": "2026-12-29T12:13:43+00:00"
   },
   {
    "title": "2026 was the year that AI changed security forever",
