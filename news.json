@@ -1,11 +1,35 @@
 {
- "updated": "2026-12-30T15:28:21+00:00",
+ "updated": "2026-12-30T21:34:33+00:00",
  "items": [
+  {
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "date": "2026-12-30T21:00:00+00:00"
+  },
+  {
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "date": "2026-12-30T16:31:42+00:00"
+  },
   {
    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
    "date": "2026-12-30T15:26:18+00:00"
+  },
+  {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "date": "2026-12-30T15:18:58+00:00"
+  },
+  {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "date": "2026-12-30T15:07:26+00:00"
   },
   {
    "title": "Apache Software Foundation discloses breach, resets credentials",
@@ -18,12 +42,6 @@
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
    "date": "2026-12-30T13:10:18+00:00"
-  },
-  {
-   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-   "date": "2026-12-30T12:51:52+00:00"
   },
   {
    "title": "Saudi Arabia clears signing of GCC-Pakistan free trade agreement",
@@ -62,28 +80,10 @@
    "date": "2026-12-30T07:57:59+00:00"
   },
   {
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-   "date": "2026-12-30T05:18:45+00:00"
-  },
-  {
-   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-   "date": "2026-12-30T02:38:42+00:00"
-  },
-  {
    "title": "2026 was the year that AI changed security forever",
    "source": "Ars Technica",
    "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
    "date": "2026-12-28T13:00:38+00:00"
-  },
-  {
-   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-   "source": "Microsoft Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-   "date": "2026-12-23T22:22:29+00:00"
   }
  ]
 }
