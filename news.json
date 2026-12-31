@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-31T17:37:31+00:00",
+ "updated": "2026-12-31T22:58:01+00:00",
  "items": [
+  {
+   "title": "UAE announces fuel prices for January 2027",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2027/energy/uae-announces-fuel-prices-for-january-2027/",
+   "date": "2026-12-31T21:26:07+00:00"
+  },
+  {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "date": "2026-12-31T20:56:54+00:00"
+  },
+  {
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "source": "Microsoft Security",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "date": "2026-12-31T20:00:00+00:00"
+  },
   {
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "source": "BleepingComputer",
@@ -44,12 +62,6 @@
    "date": "2026-12-31T08:48:35+00:00"
   },
   {
-   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-   "date": "2026-12-31T08:15:23+00:00"
-  },
-  {
    "title": "7 insights for leadership and deal-making in the hotel industry",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/brand-view/7-insights-for-leadership-and-deal-making-in-the-hotel-industry/",
@@ -68,22 +80,10 @@
    "date": "2026-12-31T07:24:40+00:00"
   },
   {
-   "title": "Dubai International forecasts more than 7.2 million passengers in January 2027",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/transport/dubai-international-forecasts-more-than-7-2-million-passengers-in-january-2027/",
-   "date": "2026-12-31T07:02:34+00:00"
-  },
-  {
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
    "date": "2026-12-30T21:00:00+00:00"
-  },
-  {
-   "title": "2026 was the year that AI changed security forever",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "date": "2026-12-28T13:00:38+00:00"
   }
  ]
 }
