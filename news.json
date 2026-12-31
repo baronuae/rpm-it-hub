@@ -1,23 +1,65 @@
 {
- "updated": "2026-12-31T02:03:32+00:00",
+ "updated": "2026-12-31T09:40:43+00:00",
  "items": [
   {
-   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "date": "2026-12-31T01:14:13+00:00"
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "date": "2026-12-31T08:51:31+00:00"
+  },
+  {
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "date": "2026-12-31T08:48:35+00:00"
+  },
+  {
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "date": "2026-12-31T08:34:19+00:00"
+  },
+  {
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "date": "2026-12-31T08:15:23+00:00"
+  },
+  {
+   "title": "7 insights for leadership and deal-making in the hotel industry",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/brand-view/7-insights-for-leadership-and-deal-making-in-the-hotel-industry/",
+   "date": "2026-12-31T07:53:03+00:00"
+  },
+  {
+   "title": "Dubai Police mobilises over 4,100 volunteers for New Year’s Eve celebrations",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-police-mobilises-over-4100-volunteers-for-new-years-eve-celebrations/",
+   "date": "2026-12-31T07:25:10+00:00"
+  },
+  {
+   "title": "New year holiday: Abu Dhabi announces transport service hours on Jan 1",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/transport/new-year-holiday-abu-dhabi-announces-transport-service-hours-on-jan-1/",
+   "date": "2026-12-31T07:24:40+00:00"
+  },
+  {
+   "title": "Dubai International forecasts more than 7.2 million passengers in January 2027",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/transport/dubai-international-forecasts-more-than-7-2-million-passengers-in-january-2027/",
+   "date": "2026-12-31T07:02:34+00:00"
+  },
+  {
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "date": "2026-12-31T02:17:50+00:00"
   },
   {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
    "date": "2026-12-30T22:47:28+00:00"
-  },
-  {
-   "title": "Here’s where you can watch the UAE’s most spectacular NYE 2027 fireworks",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/uae/heres-where-you-can-watch-the-uaes-most-spectacular-nye-2027-fireworks/",
-   "date": "2026-12-30T21:57:28+00:00"
   },
   {
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
@@ -36,48 +78,6 @@
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
    "date": "2026-12-30T15:26:18+00:00"
-  },
-  {
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-   "date": "2026-12-30T15:18:58+00:00"
-  },
-  {
-   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-   "date": "2026-12-30T15:07:26+00:00"
-  },
-  {
-   "title": "Apache Software Foundation discloses breach, resets credentials",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-   "date": "2026-12-30T13:58:29+00:00"
-  },
-  {
-   "title": "Saudi Arabia clears signing of GCC-Pakistan free trade agreement",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/trade/saudi-arabia-clears-signing-of-gcc-pakistan-free-trade-agreement/",
-   "date": "2026-12-30T12:35:00+00:00"
-  },
-  {
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-   "date": "2026-12-30T11:42:48+00:00"
-  },
-  {
-   "title": "‘Collaboration is the oilfield’s next competitive advantage’, says ADNOC Drilling CEO",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/energy/collaboration-is-the-oilfields-next-competitive-advantage-says-adnoc-drilling-ceo/",
-   "date": "2026-12-30T10:57:41+00:00"
-  },
-  {
-   "title": "UAE refers accused in flydubai hijacking case to criminal trial over terrorist plot",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/news/uae-refers-accused-in-flydubai-hijacking-case-to-criminal-trial-over-terrorist-plot/",
-   "date": "2026-12-30T09:47:02+00:00"
   },
   {
    "title": "2026 was the year that AI changed security forever",
