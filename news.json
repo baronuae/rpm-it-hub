@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-31T09:40:43+00:00",
+ "updated": "2026-12-31T17:37:31+00:00",
  "items": [
+  {
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "date": "2026-12-31T16:14:11+00:00"
+  },
+  {
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "date": "2026-12-31T15:49:47+00:00"
+  },
+  {
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "date": "2026-12-31T15:17:26+00:00"
+  },
+  {
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "date": "2026-12-31T14:45:30+00:00"
+  },
+  {
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "date": "2026-12-31T11:54:01+00:00"
+  },
   {
    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
    "source": "The Hacker News",
@@ -14,13 +44,7 @@
    "date": "2026-12-31T08:48:35+00:00"
   },
   {
-   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-   "date": "2026-12-31T08:34:19+00:00"
-  },
-  {
-   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "date": "2026-12-31T08:15:23+00:00"
@@ -50,34 +74,10 @@
    "date": "2026-12-31T07:02:34+00:00"
   },
   {
-   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-   "date": "2026-12-31T02:17:50+00:00"
-  },
-  {
-   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-   "date": "2026-12-30T22:47:28+00:00"
-  },
-  {
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "source": "Microsoft Security",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
    "date": "2026-12-30T21:00:00+00:00"
-  },
-  {
-   "title": "Princess Cruises phishing emails use real customer booking data",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-   "date": "2026-12-30T16:31:42+00:00"
-  },
-  {
-   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-   "date": "2026-12-30T15:26:18+00:00"
   },
   {
    "title": "2026 was the year that AI changed security forever",
