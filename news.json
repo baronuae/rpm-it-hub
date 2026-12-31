@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-30T21:34:33+00:00",
+ "updated": "2026-12-31T02:03:32+00:00",
  "items": [
+  {
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "date": "2026-12-31T01:14:13+00:00"
+  },
+  {
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "date": "2026-12-30T22:47:28+00:00"
+  },
+  {
+   "title": "Here’s where you can watch the UAE’s most spectacular NYE 2027 fireworks",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2026/uae/heres-where-you-can-watch-the-uaes-most-spectacular-nye-2027-fireworks/",
+   "date": "2026-12-30T21:57:28+00:00"
+  },
   {
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "source": "Microsoft Security",
@@ -38,12 +56,6 @@
    "date": "2026-12-30T13:58:29+00:00"
   },
   {
-   "title": "Webinar: Why protecting passwords is no longer enough",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-   "date": "2026-12-30T13:10:18+00:00"
-  },
-  {
    "title": "Saudi Arabia clears signing of GCC-Pakistan free trade agreement",
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/trade/saudi-arabia-clears-signing-of-gcc-pakistan-free-trade-agreement/",
@@ -66,18 +78,6 @@
    "source": "Gulf Business",
    "link": "https://gulfbusiness.com/en/2026/news/uae-refers-accused-in-flydubai-hijacking-case-to-criminal-trial-over-terrorist-plot/",
    "date": "2026-12-30T09:47:02+00:00"
-  },
-  {
-   "title": "Saudi Arabia begins supervised Tesla self-driving trials in Riyadh",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-begins-supervised-tesla-self-driving-trials-in-riyadh/",
-   "date": "2026-12-30T08:59:48+00:00"
-  },
-  {
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-   "date": "2026-12-30T07:57:59+00:00"
   },
   {
    "title": "2026 was the year that AI changed security forever",
