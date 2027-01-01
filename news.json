@@ -1,17 +1,53 @@
 {
- "updated": "2027-01-01T03:31:46+00:00",
+ "updated": "2027-01-01T11:59:20+00:00",
  "items": [
   {
-   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-   "date": "2027-01-01T02:03:26+00:00"
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "date": "2027-01-01T11:30:00+00:00"
   },
   {
-   "title": "UAE announces fuel prices for January 2027",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "date": "2027-01-01T11:20:28+00:00"
+  },
+  {
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "date": "2027-01-01T10:32:44+00:00"
+  },
+  {
+   "title": "What changed in 2026? A look back at the developments reshaping business across the GCC",
    "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2027/energy/uae-announces-fuel-prices-for-january-2027/",
-   "date": "2026-12-31T21:26:07+00:00"
+   "link": "https://gulfbusiness.com/en/2027/gcc/what-changed-in-2026-a-look-back-at-the-developments-reshaping-business-across-the-gcc/",
+   "date": "2027-01-01T10:00:27+00:00"
+  },
+  {
+   "title": "Running sales? Saudi Arabia warns retailers over undisclosed discount dates",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2027/retail/running-sales-saudi-arabia-warns-retailers-over-undisclosed-discount-dates/",
+   "date": "2027-01-01T07:50:28+00:00"
+  },
+  {
+   "title": "From AI to early detection: How MoHAP is reshaping the UAE’s healthcare landscape",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2027/health-care/from-ai-to-early-detection-how-mohap-is-reshaping-the-uaes-healthcare-landscape/",
+   "date": "2027-01-01T07:25:29+00:00"
+  },
+  {
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "date": "2027-01-01T07:02:29+00:00"
+  },
+  {
+   "title": "Dubai launches new website and app for event security services",
+   "source": "Gulf Business",
+   "link": "https://gulfbusiness.com/en/2027/dubai/dubai-launches-new-website-and-app-for-event-security-services/",
+   "date": "2027-01-01T04:00:54+00:00"
   },
   {
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -38,46 +74,10 @@
    "date": "2026-12-31T15:49:47+00:00"
   },
   {
-   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-   "date": "2026-12-31T15:17:26+00:00"
-  },
-  {
    "title": "Zoho confirms data breach after hackers compromise employee accounts",
    "source": "BleepingComputer",
    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
    "date": "2026-12-31T14:45:30+00:00"
-  },
-  {
-   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-   "date": "2026-12-31T11:54:01+00:00"
-  },
-  {
-   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-   "date": "2026-12-31T08:51:31+00:00"
-  },
-  {
-   "title": "7 insights for leadership and deal-making in the hotel industry",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/brand-view/7-insights-for-leadership-and-deal-making-in-the-hotel-industry/",
-   "date": "2026-12-31T07:53:03+00:00"
-  },
-  {
-   "title": "Dubai Police mobilises over 4,100 volunteers for New Year’s Eve celebrations",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/dubai/dubai-police-mobilises-over-4100-volunteers-for-new-years-eve-celebrations/",
-   "date": "2026-12-31T07:25:10+00:00"
-  },
-  {
-   "title": "New year holiday: Abu Dhabi announces transport service hours on Jan 1",
-   "source": "Gulf Business",
-   "link": "https://gulfbusiness.com/en/2026/transport/new-year-holiday-abu-dhabi-announces-transport-service-hours-on-jan-1/",
-   "date": "2026-12-31T07:24:40+00:00"
   },
   {
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
